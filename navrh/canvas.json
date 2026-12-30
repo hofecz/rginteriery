@@ -1,0 +1,94 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 8888,
+      "is_interactive": true,
+      "title": "Úvodní stránka",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Mobil.dc.html": {
+      "h": 8715,
+      "is_interactive": true,
+      "title": "Úvodní stránka – mobil",
+      "w": 390,
+      "x": 3040,
+      "y": 1400
+    },
+    "MobilMenu.dc.html": {
+      "h": 844,
+      "title": "Mobil – otevřené menu",
+      "w": 390,
+      "x": 3510,
+      "y": 1400
+    },
+    "Realizace.dc.html": {
+      "expand": "fill",
+      "h": 3437,
+      "is_interactive": true,
+      "title": "Detail realizace",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "RealizaceMobil.dc.html": {
+      "h": 3671,
+      "is_interactive": true,
+      "title": "Detail realizace – mobil",
+      "w": 390,
+      "x": 3980,
+      "y": 1400
+    },
+    "Styl.dc.html": {
+      "h": 1040,
+      "title": "Vizuální směr",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-25T10:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "title",
+    "mobile"
+  ],
+  "notes": {
+    "mobile": {
+      "kind": "title1",
+      "maxW": 1440,
+      "text": "Mobilní verze",
+      "w": 240,
+      "x": 3040,
+      "y": 1100
+    },
+    "title": {
+      "kind": "title1",
+      "maxW": 4480,
+      "text": "RG Interiéry — návrh nového webu",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Realizace.dc.html",
+    "Styl.dc.html",
+    "Mobil.dc.html",
+    "MobilMenu.dc.html",
+    "RealizaceMobil.dc.html"
+  ],
+  "pages": [],
+  "title": "RG Interiéry – návrh webu (kopie ke schválení)"
+}

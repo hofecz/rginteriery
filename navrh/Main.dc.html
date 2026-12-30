@@ -1,0 +1,1065 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>RG Interiéry – úvodní stránka</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Mohave';src:url(../assets/fonts/mohave-latin-ext-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+100-24F,U+2C7,U+1E80-1EFF}
+@font-face{font-family:'Mohave';src:url(../assets/fonts/mohave-latin-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+0-FF,U+2010-2044,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Kumbh Sans';src:url(../assets/fonts/kumbh-sans-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+2C7,U+1E80-1EFF}
+@font-face{font-family:'Kumbh Sans';src:url(../assets/fonts/kumbh-sans-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+2010-2044,U+20AC,U+2122,U+2212}
+body{margin:0;background:#ECE8E1;color:#1A1A1A;font-family:'Kumbh Sans',system-ui,sans-serif;font-weight:350;-webkit-font-smoothing:antialiased}
+a{color:#1A1A1A}a:hover{color:#045B61}
+img{display:block}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid #045B61;outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#FFFFFF}
+.wrap{max-width:1320px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:0;color:var(--dp,#045B61)}
+.m{font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;font-kerning:normal}
+.h2{font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;margin:14px 0 0;font-size:clamp(44px,4.5vw,64px);line-height:1.1}
+.h2 b,.h1 b{display:block;font-weight:400;color:var(--ac,#06827E)}
+.lead{margin:0;font-size:18px;line-height:1.6;color:#45484A;font-weight:350}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;box-sizing:border-box;text-decoration:none;font-size:15px;font-weight:600;border:0;cursor:pointer;background:var(--ac,#06827E);color:#FFFFFF;transition:background .2s}
+.btn:hover{background:#045B61;color:#FFFFFF}
+.btn.k{background:#1A1A1A}.btn.k:hover{background:#045B61}
+.btn.w{background:#FFFFFF;color:#1A1A1A}.btn.w:hover{background:#ECE8E1;color:#1A1A1A}
+.btn.o{background:transparent;color:#1A1A1A;box-shadow:inset 0 0 0 1px #1A1A1A}.btn.o:hover{background:#1A1A1A;color:#FFFFFF}
+.more{font-size:15px;font-weight:600;text-decoration:none;display:inline-flex;gap:12px;align-items:center;min-height:44px}
+.todo{border-bottom:1px dashed currentColor}
+.logo{display:flex;align-items:center;gap:15px;text-decoration:none}
+html{scroll-padding-top:24px}
+.navlink{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;padding-top:18px;padding-bottom:18px}
+.hdr nav{display:flex;gap:6px 30px;font-size:15px;font-weight:500}
+.hdr-cta{display:flex;gap:22px;align-items:center}
+.hdr-mob{display:none}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center}
+.hero-img{grid-column:5 / 13;grid-row:1;height:620px}
+.hero-img{position:relative;overflow:hidden}
+.hsl{position:absolute;inset:0}
+.hsl.s2,.hsl.s3,.hsl.s4,.hcs .s2,.hcs .s3,.hcs .s4{opacity:0}
+.hcs{display:grid;text-align:right}.hcs p{grid-area:1 / 1;margin:0}
+.hs-btn{position:absolute;right:0;bottom:0;width:48px;height:48px;border:0;padding:0;background:#F8F6F2;cursor:pointer;display:none;align-items:center;justify-content:center}
+.hs-btn:hover{background:#FFFFFF}
+.hs-btn:focus-visible{outline-offset:-4px}
+@media (prefers-reduced-motion:no-preference){
+.hs-btn{display:flex}
+}
+.hero-panel{grid-column:1 / 8;grid-row:1;position:relative;z-index:2;background:#F8F6F2;padding:clamp(28px,4.2vw,60px);box-sizing:border-box}
+.hero-bar{position:absolute;right:-104px;top:44px;width:208px;height:8px;background:#1A1A1A}
+.h1{margin:0;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.008em;font-size:clamp(50px,5.4vw,78px);line-height:1.09;white-space:nowrap}
+.h1 b{padding-left:.55em}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-top:36px;padding-bottom:52px}
+.facts p{margin:0;border-top:2px solid #B15724;padding-top:16px;font-size:17px;line-height:1.4;font-weight:500}
+.craft{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:end;padding-top:26px;padding-bottom:60px}
+.craft-t{grid-column:1 / 9;grid-row:1;margin:0;font-size:clamp(84px,12vw,172px);line-height:1;letter-spacing:0;position:relative;z-index:1}
+.craft-t span{display:block}
+.craft-i{grid-column:8 / 13;grid-row:1;height:336px;overflow:hidden}
+.craft-p{grid-column:8 / 13;margin:18px 0 0}
+.about{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding-top:68px;padding-bottom:68px;position:relative}
+.about > div{grid-column:6 / 13}
+.sect{padding-top:72px;padding-bottom:72px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap;margin-bottom:36px}
+.head .lead{max-width:27em}
+.svc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;text-decoration:none;color:#1A1A1A;margin-bottom:20px}
+.svc:hover{color:#1A1A1A}
+.svc-img{grid-column:5 / 13;grid-row:1;height:264px;overflow:hidden}
+.svc-card{grid-column:1 / 8;grid-row:1;position:relative;z-index:2;background:#FFFFFF;padding:14px 40px 14px 36px;display:flex;align-items:center;gap:32px}
+.svc-card > div{flex:1 1 auto;min-width:0}
+.svc h3,.ex h3{margin:0;font-family:'Mohave','Arial Narrow',sans-serif;text-transform:uppercase;font-weight:500;letter-spacing:.03em;font-size:30px;line-height:1.08}
+.svc p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#45484A}
+.svc p.sup,.ex p.sup{font-size:14px;color:#A04E1E;font-weight:500}
+.big{font-family:'Mohave','Arial Narrow',sans-serif;font-weight:500;font-size:168px;line-height:.86;width:.52em;flex:0 0 auto;text-align:center;padding-top:.1em;color:transparent;-webkit-text-stroke:1.5px var(--ac,#06827E);background:linear-gradient(var(--ac,#06827E),var(--ac,#06827E)) bottom/100% 100% no-repeat;-webkit-background-clip:text;background-clip:text}
+.svc-img img,.tile img{transition:transform .6s ease}
+.svc:hover img,.tile:hover img{transform:scale(1.03)}
+.exs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-top:44px;padding-bottom:44px}
+.ex{text-decoration:none;color:#FFFFFF;padding:4px 28px;border-left:1px solid #454545;display:flex;flex-direction:column;gap:18px}
+.ex:hover{color:#FFFFFF}.ex:hover h3{color:#D08A55}
+.ex h3{font-size:25px}
+.ex p{margin:8px 0 0;font-size:15px;line-height:1.5;color:#C9C5BE}
+.ex p.sup{color:#D08A55}
+.ex .big{font-size:104px;-webkit-text-stroke-color:#0ABAA6;background-image:linear-gradient(#0ABAA6,#0ABAA6);text-align:left}
+.fl{display:flex;gap:8px;flex-wrap:wrap}
+.fl button{min-height:44px;padding:0 18px;border:1px solid #1A1A1A;background:transparent;font-size:15px;font-weight:500;cursor:pointer}
+.fl button[aria-pressed="true"]{background:#1A1A1A;color:#FFFFFF}
+.proj{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:24px}
+.tile{text-decoration:none;color:#1A1A1A;flex-direction:column;gap:12px}
+.tile > div{height:256px;overflow:hidden}
+.tile h3{margin:0;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:23px;line-height:1.1}
+.tile span{font-size:14px;color:#5A5E61}
+.tile.a{grid-row:span 2}.tile.a > div{height:auto;flex:1 1 auto;min-height:256px}
+.steps{list-style:none;margin:0;padding:34px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;position:relative}
+.line{position:absolute;left:0;top:0;width:calc(100% + 50vw);height:3px;clip-path:inset(-10px 0 -10px 0);background:linear-gradient(90deg,#0ABAA6,#06827E 45%,#045B61)}
+.steps li{position:relative}
+.steps li::before{content:"";position:absolute;left:0;top:-39px;width:13px;height:13px;box-sizing:border-box;border-radius:50%;background:#F8F6F2;border:3px solid #06827E}
+.steps h3{margin:0 0 10px;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:23px;line-height:1.1;min-height:2.2em}
+.steps p{margin:0;font-size:15px;line-height:1.55;color:#45484A}
+.after{margin:24px 0 0;text-align:right;color:#A04E1E;font-size:17px;font-weight:500}
+.vz{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px 24px;align-items:stretch}
+.vz-t{grid-column:1 / 6;display:flex;flex-direction:column;gap:22px}
+.vz-m{grid-column:6 / 13}
+.vz-t .h2{font-size:clamp(44px,4vw,57px);white-space:nowrap}
+.vz-i{height:210px;overflow:hidden}
+.mats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.flip{display:block;width:100%;height:270px;padding:0;border:0;background:none;text-align:left;cursor:pointer;perspective:1100px;text-decoration:none;color:#FFFFFF}
+.flip .in{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+.flip .fr,.flip .bk{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#1A1A1A}
+.flip .bk{transform:rotateY(180deg)}
+.flip.on .in{transform:rotateY(180deg)}
+@media (hover:hover){.flip:hover .in{transform:rotateY(180deg)}}
+.flip .cap{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;background:#1A1A1A;color:#FFFFFF;font-size:14px;line-height:1.35;font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.flip .bk .cap{background:#045B61}
+.vz-c{display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:16px;line-height:1.55}
+.vz-c .label{margin-bottom:6px}
+.refs{display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:40px}
+.refs figure{margin:0;border-top:2px solid #B15724;padding-top:22px;display:flex;flex-direction:column;gap:18px}
+.refs blockquote{margin:0;font-size:20px;line-height:1.5;font-weight:350}
+.refs figcaption{margin-top:auto;font-size:15px;font-weight:600}
+.ig{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.ig > div{height:212px;overflow:hidden}
+.kon{position:relative;padding-top:54px;padding-bottom:54px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px 24px}
+.kon-h{grid-column:1 / -1}
+.kon-h h2{margin:12px 0 0;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(56px,6.2vw,89px);line-height:1.09;letter-spacing:.008em}
+.kon-l{grid-column:1 / 6;display:flex;flex-direction:column;gap:26px}
+.kon form{grid-column:7 / 13;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-content:start}
+.w2{grid-column:1 / -1}
+.tels{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.tels a{color:#FFFFFF;text-decoration:none;font-family:'Mohave','Arial Narrow',sans-serif;font-size:28px;letter-spacing:.02em;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.kon legend{font-size:14px;font-weight:600;color:#FFFFFF;padding:0}
+.field input,.field textarea{width:100%;box-sizing:border-box;padding:13px 16px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.08);color:#FFFFFF;font:inherit;font-size:16px;border-radius:0;min-height:50px}
+.field input::placeholder,.field textarea::placeholder{color:#E3EDEC;opacity:1}
+.field input:focus-visible,.field textarea:focus-visible{outline:2px solid #FFFFFF;outline-offset:2px}
+.kon fieldset{border:0;margin:0;padding:0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{position:relative;display:inline-flex}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;box-sizing:border-box;border:1px solid rgba(255,255,255,.7);font-size:15px;font-weight:500}
+.chip input:checked + span{background:#FFFFFF;color:#045B61;border-color:#FFFFFF}
+.chip input:focus-visible + span{outline:2px solid #FFFFFF;outline-offset:2px}
+.ph{width:100%;height:270px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;border:1px dashed rgba(255,255,255,.7);font-size:15px;line-height:1.5;color:#FFFFFF}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-top:44px;padding-bottom:28px;font-size:15px;line-height:1.65;color:#C9C5BE}
+.foot a,.legal a{color:#FFFFFF}
+.foot a{text-decoration:none;display:flex;align-items:center;min-height:44px}
+.foot .label{color:#A7A29A;margin-bottom:8px}
+.legal{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;border-top:1px solid #454545;padding-top:14px;padding-bottom:24px;font-size:13px;color:#A7A29A}
+.legal a{min-height:44px;display:inline-flex;align-items:center}
+.menu{position:fixed;top:0;left:0;right:0;height:100%;max-height:900px;overflow-y:auto;z-index:60;background:#1A1A1A;color:#FFFFFF;box-sizing:border-box;padding:0 20px 28px;display:flex;flex-direction:column}
+.menu nav{display:flex;flex-direction:column;margin-top:24px;border-top:1px solid #454545}
+.menu nav a{color:#FFFFFF;text-decoration:none;font-family:'Mohave','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.02em;font-size:38px;line-height:1;padding:18px 0 14px;border-bottom:1px solid #454545}
+.ib{width:48px;height:48px;border:0;background:transparent;color:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer}
+@media (max-width:900px){
+html{scroll-padding-top:76px;scroll-padding-bottom:68px}
+.hdr{height:68px;padding:0 20px;position:sticky;top:0;z-index:45;background:#ECE8E1;box-shadow:0 1px 0 #C9C3B8}
+.hdr nav,.hdr-cta{display:none}
+.hdr-mob{display:flex;align-items:center;gap:4px;margin-right:-12px}
+.wrap{padding-left:20px;padding-right:20px}
+.logo{gap:12px}
+.h2,.vz-t .h2{font-size:42px}
+#postup .h2{font-size:38px}
+.about .h2{font-size:33px}
+.lead{font-size:17px;line-height:1.5}
+.hero{display:block;margin:0 -20px}
+.hero-img{height:300px}.hs-btn{bottom:auto;top:0}.hcs{text-align:left}
+.hero-panel{margin:-64px 12px 0;padding:26px 22px 18px}
+.hero-bar{right:auto;left:22px;top:-4px;width:88px}
+.h1{font-size:43px}
+.hero-act .btn,.hero-act .more{width:100%;justify-content:center}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;padding-top:22px;padding-bottom:26px}
+.facts p{font-size:16px;padding-top:12px}
+.craft{display:block;padding-top:8px;padding-bottom:40px}
+.craft-t{font-size:88px;line-height:1.04}
+.craft-i{height:125px;margin-top:-8px}
+.craft-p{margin-top:14px}
+.about{display:block;padding-top:40px;padding-bottom:40px}
+.sect{padding-top:38px;padding-bottom:38px}
+.head{margin-bottom:20px;gap:12px}
+.svc{grid-template-columns:minmax(0,1fr) 112px;align-items:stretch;margin-bottom:12px}
+.svc-img{grid-column:2;height:100%;min-height:138px;position:relative}.svc-img img{position:absolute;inset:0}
+.svc-card{grid-column:1;margin:0;padding:12px 14px;gap:14px;align-items:center}
+.svc-card svg{display:none}
+.big{font-size:96px}
+.svc h3{font-size:23px}
+.svc p{font-size:14px;line-height:1.4;margin-top:5px}
+.exs{grid-template-columns:1fr;padding-top:8px;padding-bottom:8px}
+.ex{border-left:0;border-bottom:1px solid #454545;padding:12px 0;flex-direction:row;align-items:center;gap:18px}
+.ex:last-child{border-bottom:0}
+.ex .big{font-size:76px}
+.ex h3{font-size:22px}.ex p{margin-top:4px;line-height:1.4}
+.swipe,.proj,.refs,.ig{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin-left:-20px;margin-right:-20px;padding:0 20px 8px;scrollbar-width:none}
+.proj > *,.refs > *,.ig > *{scroll-snap-align:start;flex:0 0 auto}
+.proj{padding-left:20px}
+.tile{width:280px}
+.tile > div,.tile.a > div{height:280px;flex:0 0 auto}
+.steps{display:flex;flex-direction:column;gap:12px;padding:4px 0 0 32px}
+.line{left:5px;top:6px;width:3px;height:calc(100% + 96px);clip-path:inset(0 -10px 0 -10px);background:linear-gradient(#0ABAA6,#06827E 45%,#045B61)}
+.steps li::before{left:-32px;top:3px}
+.steps h3{min-height:0;margin-bottom:4px}
+.steps p{line-height:1.5}
+.after{text-align:left;margin:20px 0 0;padding-left:32px}
+.vz{display:flex;flex-direction:column;gap:20px}
+.vz-t{gap:14px}
+.vz-t,.vz-m{width:100%}
+.vz-i{height:135px}
+.mats{gap:8px}
+.flip{height:142px}
+.flip .cap{padding:6px 8px;font-size:12px;line-height:1.3;min-height:44px;box-sizing:border-box}
+.flip .cap svg{display:none}
+.flip .bk .m{font-size:19px !important;left:8px !important;top:10px !important;right:6px !important}
+.refs figure{width:324px;box-sizing:border-box;background:#F8F6F2;padding:18px;gap:12px}
+.refs blockquote{font-size:16px}
+.ig > div{width:132px;height:150px}
+.kon{display:block;padding-top:44px;padding-bottom:36px}
+.kon-h h2{font-size:38px}
+.kon-l{margin-top:12px;gap:14px}
+.kon form{margin-top:20px;gap:14px 10px}
+.field{gap:6px}.field input,.field textarea{padding:11px 12px}
+.chip span{padding:0 13px}
+.kon form .btn{width:100%}
+.tels{gap:14px 10px}
+.tels a{font-size:24px}
+.ph{height:128px}.kon textarea{height:70px}.foot .tag{display:none}
+.foot{grid-template-columns:1fr 1fr;gap:14px 20px;padding-top:32px;padding-bottom:14px;font-size:14px}
+.foot > :first-child{grid-column:1 / -1}
+.soc{grid-column:1 / -1}.soc a{display:inline-flex;margin-right:24px}
+}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+.big{animation:paint linear both;animation-timeline:view();animation-range:entry 40% entry calc(100% + 240px)}
+.line{animation:draw linear both;animation-timeline:view();animation-range:entry 100% entry calc(100% + 380px)}
+}}
+@keyframes rv{from{opacity:0;transform:translateY(26px)}}
+@keyframes paint{from{background-size:100% 0%}}
+@keyframes draw{from{clip-path:inset(-10px 100% -10px 0)}}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+@media (max-width:900px){.line{animation-name:drawv;animation-range:entry 10% entry 100%}}
+@keyframes drawv{from{clip-path:inset(0 -10px 100% -10px)}}
+
+/* ===== VZHLED: jen barvy, sklo, přechody a animace; rozložení a texty jsou původní ===== */
+.label{letter-spacing:0;text-transform:none;font-size:16px;line-height:15px;font-weight:600}
+.h2 b,.h1 b,.det1 b{color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text;padding-top:.14em;margin-top:-.14em}
+.dark .h2 b{color:#FFFFFF;background:none}
+.label{color:#A04E1E}
+.hero-act .btn.k{background:linear-gradient(100deg,rgba(4,91,97,.8),rgba(4,96,101,.74));-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.hero-act .btn.k:hover{background:rgba(4,91,97,.94)}
+.btn,.btn.k{border-radius:999px;background:linear-gradient(100deg,#06827E,#045B61 55%,#06827E);background-size:200% 100%;transition:background-position .6s ease,background-color .3s}
+.btn:hover,.btn.k:hover{background:linear-gradient(100deg,#06827E,#045B61 55%,#06827E);background-size:200% 100%;background-position:100% 0}
+.btn.w{background:#FFFFFF;color:#045B61}.btn.w:hover{background:#ECE8E1;color:#045B61}
+.vz-c .label{line-height:19px;margin-top:-2px;margin-bottom:4px}
+.todo{border-bottom:0;background:rgba(177,87,36,.12);padding:0 .3em}
+.dark .todo{background:rgba(208,138,85,.2)}
+.svc-card > svg,.cap > svg{display:none}
+.hero-bar{display:none}
+.hero-panel{background:rgba(248,246,242,.74);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 18px 50px rgba(3,63,69,.09)}
+.facts{position:relative;isolation:isolate;gap:0;padding-top:28px;padding-bottom:64px}
+.facts::before{content:"";position:absolute;z-index:-1;top:28px;bottom:64px;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);border-radius:4px;background:linear-gradient(100deg,#045B61,#06827E 70%,#089A90)}
+.facts p{border:0;padding:34px 28px 34px 32px;font-size:20px;line-height:1.35;font-weight:600;color:#FFFFFF}
+.refs figure{border-top-color:transparent}
+.grad{background:linear-gradient(118deg,#033F45,#045B61 32%,#06827E 70%,#0ABAA6 120%)}
+/* úvodní fotka: symbol loga se otevře a v něm jde prostor od skici po hotovou realizaci */
+.hero-img{--h:620px;--d:calc(var(--h) * .587);--x:46%}
+.fz,.skc,.src{position:absolute;inset:0;width:100%;height:100%}
+.src{opacity:0;object-fit:cover}
+.f6,.f7,.f8,.hcs .c1{opacity:0}.hcs .s2{opacity:1}
+.skc{display:none;z-index:1}
+.lg{position:absolute;z-index:2;width:2040px;height:2040px;left:calc(var(--x) + var(--d) * .566 + 6px);top:calc(56.6% + 5px);margin:-1154.6px 0 0 -683.4px;transform-origin:33.5% 56.6%;opacity:0;pointer-events:none}
+.hs-btn{z-index:3;right:14px;bottom:14px;border-radius:50%;background:rgba(248,246,242,.72);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+.hs-btn:hover{background:#FFFFFF}
+/* další služby na světlém podkladu, bez dělicích čar */
+.exs{gap:0 40px;padding-top:28px;padding-bottom:72px}
+.ex,.ex:hover{color:#1A1A1A;border:0;padding-left:0;padding-right:0}
+.ex:hover h3{color:#045B61}
+.ex p{color:#45484A}.ex p.sup{color:#A04E1E}
+.exw .todo{background:rgba(177,87,36,.12)}
+.svc-card{background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5)}
+.pw{position:relative}
+.pw > img,.pw .ph2,.pw .ph2 img{position:absolute;inset:0}.pw .ph2{overflow:hidden}
+.fl button{border-color:transparent;border-radius:999px;background:rgba(6,130,126,.1);transition:background .3s}
+.fl button:hover{background:rgba(6,130,126,.2)}
+.fl button[aria-pressed="true"]{background:linear-gradient(100deg,#06827E,#045B61)}
+/* linka spolupráce se symboly loga */
+.line{height:4px;left:7.142%;width:85.716%;top:14px}
+.line{display:none}
+.steps li::after{content:"";position:absolute;height:4px;border-radius:2px;top:-42px;left:calc(50% + 24px);width:calc(100% + 18px - 48px);background:linear-gradient(90deg,#0ABAA6,#06827E);transform-origin:0 50%}
+.steps li:nth-child(n+3)::after{background:linear-gradient(90deg,#08978C,#06827E)}
+.steps li:nth-child(n+5)::after{background:linear-gradient(90deg,#06827E,#045B61)}
+.steps li:last-child::after{display:none}
+.steps li.rv{animation:none}
+.steps.seq h3,.steps.seq p{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.steps.seq p{transition-delay:.12s}
+.steps.seq li::before{transform:scale(0) rotate(-120deg);transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.steps.seq li::after{transform:scaleX(0);transition:transform .5s .42s cubic-bezier(.5,0,.3,1)}
+.steps.seq li.on h3,.steps.seq li.on p,.steps.seq li.on::before,.steps.seq li.on::after{opacity:1;transform:none}
+#postup .head{justify-content:center;text-align:center;margin-bottom:56px}
+.steps{grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;padding-top:56px;text-align:center}
+.steps h3{font-size:22px;min-height:2.2em}
+.steps li:last-child h3{color:#A04E1E}
+.steps li::before{width:32px;height:32px;top:-56px;left:calc(50% - 16px);border:0;background:#F8F6F2 url(../assets/logo/symbol.svg) center/100% no-repeat;box-shadow:0 0 0 6px #F8F6F2}
+/* reference: průsvitné zelené boxy nad symbolem loga */
+.rfw{position:relative;overflow:clip}
+.rfw .asm{width:760px;height:760px;right:-120px;top:calc(50% - 380px)}
+#ref{position:relative;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(60px,7.2vw,104px);line-height:1.12;color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text;width:fit-content;padding-top:.18em;margin-top:-.1em}
+.refs blockquote{font-size:21px;font-weight:400}.refs figure:first-child blockquote{font-size:25px;line-height:1.42}.refs figcaption{font-size:17px}
+.refs{position:relative;gap:20px}
+.refs figure{position:relative;border:0;padding:84px 36px 32px;gap:28px;border-radius:4px;color:#FFFFFF;background:linear-gradient(135deg,rgba(4,91,97,.9),rgba(5,105,108,.84));-webkit-backdrop-filter:blur(10px) saturate(1.3);backdrop-filter:blur(10px) saturate(1.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.refs figure::before{content:"\201C";position:absolute;left:32px;top:26px;height:44px;overflow:hidden;font-family:'Mohave','Arial Narrow',sans-serif;font-size:120px;line-height:104px;color:#D08A55}
+.refs figcaption{color:#F0C5A2}
+.refs figcaption span{color:#FFFFFF !important}
+/* vzorky: šikmé odkrytí místo otáčení */
+.flip,.flip .in{perspective:none;transform-style:flat}
+.flip .in,.flip.on .in,.flip:hover .in{transform:none}
+.flip .bk{transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;clip-path:polygon(-70% 0,-70% 0,0 100%,-70% 100%);transition:clip-path .9s cubic-bezier(.65,0,.15,1)}
+.flip.on .bk{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}
+@media (hover:hover){.flip:hover .bk{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}}
+.flip .cap,.flip .bk .cap{background:rgba(3,63,69,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
+/* formulář */
+.hero-panel,.svc-card,.svc-img,.hero-img,.tile > div,.flip .in,.flip .fr,.flip .bk,.vz-i,.craft-i,.ig > div,.ph{border-radius:4px}
+.svc-img,.flip .in{overflow:hidden}
+.field input,.field textarea{border-radius:4px;border-color:rgba(255,255,255,.55);background:rgba(3,63,69,.3)}
+.chip span{border-radius:999px;border-color:transparent;background:rgba(3,63,69,.36)}
+.chip input:checked + span{border-color:transparent}
+.ph{border:0;background:rgba(255,255,255,.16)}
+.menu{background:linear-gradient(118deg,#033F45,#045B61 32%,#06827E 70%,#0ABAA6 120%)}
+.menu nav,.menu nav a{border-color:rgba(255,255,255,.22)}
+.menu .btn{background:#FFFFFF;color:#045B61}.menu .btn[style]{color:#FFFFFF}
+.dot::before{border-color:#06827E}
+.tip{background:rgba(3,63,69,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.asm{position:absolute;overflow:visible}
+/* šipky: bílá v karamelovém kruhu */
+.ar{flex:0 0 auto;display:block;border-radius:50%;background:linear-gradient(135deg,#D08A55,#B15724 55%,#A04E1E);overflow:hidden}
+.ar path{fill:none;stroke:#FFFFFF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ar.dn{margin:-5px 0}
+.more:hover .ar path{animation:arr .55s cubic-bezier(.6,0,.2,1)}
+@media (prefers-reduced-motion:no-preference){.ar.dn path{animation:ard 2.4s ease-in-out infinite}}
+@media (prefers-reduced-motion:reduce){.more:hover .ar path{animation:none}}
+@keyframes arr{0%{transform:none}45%{transform:translateX(26px)}45.1%{transform:translateX(-26px)}100%{transform:none}}
+@keyframes ard{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+@media (max-width:900px){
+.facts{gap:0;padding-top:20px;padding-bottom:36px}.facts::before{top:20px;bottom:36px;left:20px;right:20px}.facts p{padding:20px 16px;font-size:17px}
+.hero-img{border-radius:0}
+.hdr{background:rgba(236,232,225,.78);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:none}
+.hero-img{--h:300px;--x:30%}
+.lg{width:1275px;height:1275px;margin:-721.7px 0 0 -427.1px}
+.hs-btn{top:10px;bottom:auto;right:10px}
+#postup .head{text-align:left;justify-content:flex-start;margin-bottom:20px}
+.steps{display:flex;gap:16px;padding-top:4px;text-align:left}
+.steps h3{font-size:23px;min-height:0}
+.steps li::after{left:-27px;top:30px;width:4px;height:calc(100% - 22px);transform-origin:50% 0;background:linear-gradient(#0ABAA6,#06827E)}
+.steps li:nth-child(n+3)::after{background:linear-gradient(#08978C,#06827E)}.steps li:nth-child(n+5)::after{background:linear-gradient(#06827E,#045B61)}
+.steps.seq li::after{transform:scaleY(0)}
+.exs{gap:0;padding-top:0;padding-bottom:28px}.ex{border:0}
+#ref{font-size:62px}.refs blockquote,.refs figure:first-child blockquote{font-size:18px;line-height:1.5}.refs{gap:12px}
+.refs figure{padding:72px 24px 24px;background:linear-gradient(135deg,rgba(4,91,97,.9),rgba(5,105,108,.84))}
+.rfw .asm{width:460px;height:460px;right:-150px;top:150px}
+.steps li::before{left:-39px;top:-3px;width:28px;height:28px;box-shadow:0 0 0 4px #F8F6F2}
+.asm{opacity:.75}
+.ar.dn{width:28px;height:28px;margin:0 -7px 0 0}
+}
+/* ===== STYL: bílá, vzduch, zelená jako hlavní barva, hnědá jen v drobnostech ===== */
+body{background:#FFFFFF}
+#top{--bl:20px}
+.btn,.btn.k,.fl button,.chip span,.hs-btn,.hero-panel,.svc-card,.svc-img,.hero-img,.tile > div,.flip .in,.flip .fr,.flip .bk,.vz-i,.craft-i,.ig > div,.ph,.field input,.field textarea{border-radius:0}
+.fl button{background:transparent;border:1px solid rgba(4,91,97,.35)}
+.fl button:hover{background:rgba(6,130,126,.08)}
+.fl button[aria-pressed="true"]{border-color:transparent;color:#FFFFFF}
+.chip span{border:1px solid rgba(255,255,255,.55);background:transparent}
+.steps li::before{background-color:#FFFFFF;box-shadow:0 0 0 6px #FFFFFF}
+.steps.loop h3,.steps.loop p{opacity:1;transform:none}
+.steps.wipe li::after{transform-origin:100% 50%;transition-delay:0s !important}
+.mats{gap:10px}
+/* přednosti: jen čtyři výrazné texty na bílé */
+.facts::before{display:none}
+.facts p{border:0;padding:0;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:25px;line-height:1.16;color:#045B61}
+/* logo jako průzor: v úvodu ukáže skicu pod fotkou, u řemesla zvětší detail */
+.xr,.lp{position:absolute;inset:0;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='251 127.4 339.8 339.8'%3E%3Cpath fill-rule='evenodd' d='M 420.89 127.4 C 514.71 127.4 590.76 203.46 590.76 297.28 C 590.76 303.63 590.41 309.9 589.73 316.07 C 461.89 316.07 470.05 316.07 362.5 316.07 L 366.91 323.58 L 588.73 323.58 C 577.55 395.48 521.28 452.46 449.73 464.7 L 288.79 190.48 C 319.93 152.01 367.54 127.4 420.89 127.4 Z M 441.72 465.88 C 434.89 466.71 427.94 467.15 420.89 467.15 C 327.07 467.15 251.02 391.09 251.02 297.28 C 251.02 259.72 263.21 225.02 283.85 196.89 Z M 441.72 465.88 '/%3E%3C/svg%3E") no-repeat var(--mx,70%) var(--my,50%)/var(--ms,0px) var(--ms,0px);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='251 127.4 339.8 339.8'%3E%3Cpath fill-rule='evenodd' d='M 420.89 127.4 C 514.71 127.4 590.76 203.46 590.76 297.28 C 590.76 303.63 590.41 309.9 589.73 316.07 C 461.89 316.07 470.05 316.07 362.5 316.07 L 366.91 323.58 L 588.73 323.58 C 577.55 395.48 521.28 452.46 449.73 464.7 L 288.79 190.48 C 319.93 152.01 367.54 127.4 420.89 127.4 Z M 441.72 465.88 C 434.89 466.71 427.94 467.15 420.89 467.15 C 327.07 467.15 251.02 391.09 251.02 297.28 C 251.02 259.72 263.21 225.02 283.85 196.89 Z M 441.72 465.88 '/%3E%3C/svg%3E") no-repeat var(--mx,70%) var(--my,50%)/var(--ms,0px) var(--ms,0px)}
+.xr{z-index:2}.lp{z-index:1}.xr img,.lp img{width:100%;height:100%;object-fit:cover}
+.lp img{object-position:center 62%;filter:brightness(1.1) contrast(1.08)}
+.craft-i{isolation:isolate}
+.hero-img,.craft-i{touch-action:pan-y}
+.craft-i{position:relative}.craft-i.rv{animation:none}
+.craft-t span span{color:#B15724 !important}
+/* o nás */
+.ab.grad{background:#FFFFFF !important;color:#1A1A1A !important}
+.ab .h2{color:#1A1A1A}.ab .h2 b{color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text}
+.ab p,.ab p span{color:#45484A !important}.ab p span{color:#1A1A1A !important}.ab p.label{color:#A04E1E !important}
+.ab .asm path{fill:rgba(6,130,126,.1)}
+/* názvy služeb písmem nadpisů */
+.svc h3,.ex h3{font-weight:400;letter-spacing:.012em;line-height:1.08;font-size:27px;color:#1A1A1A}
+.svc-card{background:rgba(255,255,255,.46);-webkit-backdrop-filter:blur(24px) saturate(1.1);backdrop-filter:blur(24px) saturate(1.1)}
+.svc-card p{color:#1A1A1A}
+/* reference: čistá typografie, první citace velká */
+.refs figure,.refs figure:nth-child(n){background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;color:#1A1A1A;border-radius:0;gap:20px}
+.refs figure::before{display:none}
+.refs figure:first-child::before{content:"\201C";display:block;position:static;height:58px;font-size:150px;line-height:130px;color:#06827E;opacity:1}
+.refs blockquote{font-size:20px;line-height:1.55}
+.refs figcaption{margin-top:0;font-size:16px;color:#045B61}.refs figcaption span{color:#5A5E61 !important}
+/* závěr: jeden souvislý zelený přechod od Ze stavby přes kontakt až po konec patičky */
+.end{background:linear-gradient(172deg,#06827E 0,#056F6F 22%,#045B61 48%,#033F45 78%,#022F34)}
+.igs,#kontakt.grad,footer.dark{background:none !important}
+.igs h2,.igs .more,.igs .more:hover{color:#FFFFFF}
+.igs{margin:0}
+.foot,.legal,.foot .label{color:#C5D6D5}.legal{border-color:rgba(255,255,255,.18)}
+@media (min-width:901px){
+#top{--bl:calc((100vw - min(100vw,1320px)) / 2 + clamp(16px,4vw,56px));overflow-x:clip}
+.sect{padding-top:120px;padding-bottom:120px}
+.h2{font-size:clamp(46px,5vw,72px);line-height:1.08}
+.head{margin-bottom:56px}
+/* úvod: animace přes celou šířku až do rohů, text na skle nad ní */
+.hdr{position:relative;z-index:45}
+.hdr:has(+ .hs)::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.hs{position:relative;max-width:none;padding:0 !important;margin-top:-88px}
+.hero-img{grid-column:1 / -1;height:800px;--x:55%}
+.hero-panel{justify-self:start;width:680px;grid-column:1 / -1;margin:88px 0 0 var(--bl);padding:48px 52px;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(12px) saturate(1.15);backdrop-filter:blur(12px) saturate(1.15);box-shadow:none}
+.hero-panel .h1 b{background:linear-gradient(96deg,#034B50,#056E6C);-webkit-background-clip:text;background-clip:text}
+.hero-panel .label{color:#8E4319}.hero-panel .lead{color:#1A1A1A;font-weight:450}
+.hs > div:last-child{position:absolute;z-index:3;left:var(--bl);right:76px;bottom:18px;padding:0 !important;pointer-events:none}
+.hcs p{justify-self:end;padding:9px 14px;background:rgba(255,255,255,.8);color:#1A1A1A;font-size:14px}
+.facts{gap:48px;padding-top:72px;padding-bottom:72px}
+.craft{align-items:center;padding-top:48px;padding-bottom:40px}
+.craft-t{grid-column:1 / 8;grid-row:1 / 3;font-size:clamp(72px,8vw,116px);line-height:1.02}
+.craft-i{grid-column:8 / 13;grid-row:1;height:300px}.craft-p{grid-column:8 / 13;grid-row:2;margin-top:20px}
+.about{position:relative;padding-top:120px;padding-bottom:40px}
+.svc{margin-bottom:56px}.svc-img{height:380px;margin-right:calc(var(--bl) * -1)}
+.svc-card{padding:34px 48px 34px 0}
+.svc:nth-of-type(even) .svc-img{grid-column:1 / 9;margin-right:0;margin-left:calc(var(--bl) * -1)}
+.svc:nth-of-type(even) .svc-card{grid-column:7 / 13;padding:34px 0 34px 48px}
+.exs{gap:0 48px;padding-top:16px;padding-bottom:72px}
+.proj{gap:40px 20px}
+.refs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:56px 104px;align-items:start}
+.refs figure:first-child{grid-row:1 / 3}
+.refs figure:first-child blockquote{font-size:34px;line-height:1.38;font-weight:300}
+.refs figure:nth-child(2){padding-top:62px}
+.rfw > .wrap{padding-top:40px !important;padding-bottom:130px !important}
+#ref{font-size:clamp(46px,5vw,72px);margin-bottom:28px !important}
+.igs > .wrap{padding-top:104px !important;padding-bottom:0 !important}
+.ig{gap:16px}.ig > div{height:auto;aspect-ratio:1}
+#sluzby,#realizace .head,#postup,#vzorkovna,.kon{position:relative}
+.about > div.rv{animation:none}
+.kon,.about{max-width:none;padding-left:var(--bl);padding-right:var(--bl)}
+.kon{padding-top:112px;padding-bottom:84px}
+}
+@media (max-width:900px){
+.hdr{background:rgba(255,255,255,.9)}
+.hero-panel{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:none}
+.hero-img{height:400px}.hero-panel{margin-top:-170px}
+.facts{gap:26px 22px;padding-top:36px;padding-bottom:36px}.facts p{padding:0;font-size:21px}
+.craft{padding-top:16px;padding-bottom:28px}
+.craft-t{font-size:68px}.craft-i{height:200px;margin-top:10px}
+.sect{padding-top:48px;padding-bottom:48px}
+.steps li::before{box-shadow:0 0 0 4px #FFFFFF}.steps.wipe li::after{transform-origin:50% 100%}
+.svc{margin-bottom:26px}.svc-card{padding:8px 14px 8px 0}
+.exs{padding-top:0}.ex{padding:14px 0}
+#ref{font-size:42px;margin-bottom:14px !important}
+.rfw > .wrap{padding-top:12px !important;padding-bottom:52px !important}
+.refs{display:flex;flex-direction:column;gap:34px;margin:0;padding:0;overflow:visible}
+.refs figure,.refs figure:nth-child(n){width:auto;gap:12px;padding:0}
+.refs figure:first-child::before{height:42px;font-size:110px;line-height:96px}
+.refs figure:first-child blockquote{font-size:23px;line-height:1.42;font-weight:300}
+.refs blockquote{font-size:18px}
+.igs > .wrap{padding-top:48px !important;padding-bottom:0 !important}
+.kon{padding-top:64px}
+.ig > div{width:172px;height:172px}
+}
+@media (min-width:901px){.ab .asm{width:420px !important;height:420px !important;left:calc(var(--bl) + 28px) !important;margin-top:-170px !important}}
+@media (max-width:900px){.ab .asm{display:none}}
+
+/* ===== JEDNOTNÉ SEKCE: stejný nadpis, stejný popisek, stejné mezery ===== */
+#top{--h2:38px;--lg:18px;--gp:14px}
+.h2,#postup .h2,.vz-t .h2,.about .h2,#ref,.igs h2.m,.kon-h h2{font-size:var(--h2) !important;line-height:1.08 !important;margin-top:0;letter-spacing:.012em}
+.head .label,.vz-t > div:first-child .label,.kon-h .label,.about > div > .label:first-child{margin:0 0 var(--lg)}
+.flip .cap,.flip .bk .cap{background:rgba(255,255,255,.72);color:#045B61;font-weight:600;-webkit-backdrop-filter:blur(16px) saturate(1.25);backdrop-filter:blur(16px) saturate(1.25)}
+.mats,.ig{gap:var(--gp)}
+@media (min-width:901px){
+#top{--h2:clamp(44px,4.4vw,63px);--lg:24px;--gp:16px}
+.proj{gap:40px var(--gp)}
+.vz{gap:48px 40px}.vz-t .h2{white-space:nowrap}
+#postup .head{justify-content:flex-start;text-align:left}
+}
+@media (min-width:1400px){
+/* název sekce svisle u levého kraje */
+#sluzby .head .label,#realizace .head .label,#postup .head .label,#vzorkovna .vz-t > div:first-child .label,.kon-h .label,.about > div > .label:first-child{position:absolute;left:calc(var(--bl) * .36);top:128px;writing-mode:vertical-rl;transform:rotate(180deg);line-height:1;font-size:17px;margin:0}
+#realizace .head .label{left:calc(var(--bl) * -.64);top:8px}
+.kon-h .label{top:122px}
+.head .h2,#vzorkovna .h2,.kon-h h2,.about .h2{margin-top:0}
+}
+
+/* úvodní box: od levého kraje, text v jedné ose, plynule přijede */
+.h1 b{padding-left:0}
+.svc p{margin-top:12px}
+@media (min-width:901px){
+.hero-panel{width:calc(var(--bl) + 660px);margin-left:0;padding-left:var(--bl)}
+.svc h3{font-size:clamp(34px,3.3vw,48px)}.ex h3{font-size:30px}
+}
+@media (max-width:900px){.hero-panel{margin-left:0;margin-right:24px;padding-left:20px}}
+/* nejdřív jen animace přes celou plochu, box s textem přijede z boku až k hotové fotce */
+@media (min-width:901px){
+.hs.intro:not(.ready) .hero-panel,.hs.intro:not(.ready) > div:last-child{opacity:0;pointer-events:none}
+.hs.intro.ready .hero-panel{animation:box .9s cubic-bezier(.2,.8,.2,1) both}
+.hs.intro.ready .hero-panel > *{animation:boxin .7s .3s cubic-bezier(.2,.8,.2,1) both}
+.hs.intro.ready .hero-panel > :nth-child(3){animation-delay:.38s}.hs.intro.ready .hero-panel > :nth-child(4){animation-delay:.46s}.hs.intro.ready .hero-panel > :nth-child(5){animation-delay:.54s}
+.hs.intro.ready > div:last-child{animation:ink2 .6s .5s both}
+}
+@media (max-width:900px) and (prefers-reduced-motion:no-preference){.hero-panel{animation:box .9s .3s cubic-bezier(.2,.8,.2,1) both}}
+@keyframes box{from{transform:translateX(-100%)}}
+@keyframes ink2{from{opacity:0}}
+@keyframes boxin{from{opacity:0;transform:translateX(-28px)}}
+.svc:first-of-type .svc-img img{object-position:center 54%}
+/* služby: na fotku přesahuje jen pruh, ve kterém leží text */
+@media (min-width:901px){
+.svc-card{grid-column:2 / 7;padding:34px 28px 34px 44px}
+.svc:nth-of-type(even) .svc-card{grid-column:8 / 13;padding:34px 0 34px 28px}
+.svc:first-of-type .svc-card{grid-column:3 / 7}
+}
+@media (max-width:900px){.svc-card{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}}
+.svc p,.ex p{text-wrap:balance}.svc p.sup,.svc .todo{color:#7E3813}
+@media (max-width:900px){.hero-img{height:470px}.hero-panel{margin-top:-104px}}
+/* služby se objevují postupně */
+.svc.rv,.ex.rv{animation:none}
+.pre .svc-img{clip-path:inset(0 0 0 100%)}
+.svc.pre:nth-of-type(even) .svc-img{clip-path:inset(0 100% 0 0)}
+.pre .svc-card{clip-path:inset(0 100% 0 0)}
+.pre h3,.pre p{opacity:0;transform:translateY(22px)}
+.svc.pre.in .svc-img,.svc.pre.in .svc-card{clip-path:inset(0 0 0 0)}
+.pre.in h3,.pre.in p{opacity:1;transform:none}
+.pre.in .svc-img{transition:clip-path 1.1s cubic-bezier(.7,0,.15,1)}
+.pre.in .svc-card{transition:clip-path .8s .55s cubic-bezier(.7,0,.15,1)}
+.pre.in h3,.pre.in p{transition:opacity .7s var(--t,0s) ease,transform .8s var(--t,0s) cubic-bezier(.2,.8,.2,1)}
+.svc.pre h3{--t:.95s}.svc.pre p{--t:1.15s}.svc.pre p.sup{--t:1.3s}
+.ex.pre p{--t:.16s}
+@media (min-width:901px){
+.ex.pre:nth-child(2) h3{--t:.35s}.ex.pre:nth-child(2) p{--t:.51s}
+.ex.pre:nth-child(3) h3{--t:.7s}.ex.pre:nth-child(3) p{--t:.86s}
+.ex.pre:nth-child(4) h3{--t:1.05s}.ex.pre:nth-child(4) p{--t:1.21s}
+}
+/* průzor s barevnou skicou: světlý obrys a stín, aby se odlišil od fotky */
+.xw{position:absolute;inset:0;z-index:2;pointer-events:none;filter:drop-shadow(0 0 1px #FFFFFF) drop-shadow(0 0 1px #FFFFFF) drop-shadow(0 10px 22px rgba(3,45,50,.38))}
+.xr img{filter:saturate(1.3) brightness(1.07)}
+/* materiály ve vybraných realizacích */
+.proj .tile > div{position:relative}
+.mdot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#FFFFFF;box-shadow:0 0 0 4px rgba(255,255,255,.38),0 1px 6px rgba(0,0,0,.35);opacity:0;transform:scale(.4);transition:opacity .3s,transform .35s cubic-bezier(.3,1.4,.5,1),background .2s;pointer-events:none}
+.tile:hover .mdot{opacity:1;transform:none}
+.mdot.on{background:#06827E;transform:scale(1.35) !important}
+.mdot[hidden]{display:none}
+.mtag{position:absolute;z-index:2;left:0;top:0;width:max-content;max-width:min(240px,calc(100% - 16px));box-sizing:border-box;padding:9px 14px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#045B61;font-size:15px;line-height:1.3;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.tile .mtag{font-size:15px;color:#045B61}
+.mtag.on{opacity:1}
+@media (hover:none){.mdot{opacity:1;transform:none}}
+.mtag{text-wrap:balance}
+.hero-panel .lead{font-weight:500}.hero-panel .label{color:#7E3813}
+@media (prefers-reduced-motion:no-preference){
+.lg{animation:zoom 1.1s cubic-bezier(.75,0,.2,1) both}
+.lg .a{animation:gone .3s .55s both}.lg .b{animation:gone .3s .63s both}.lg .c{animation:gone .3s .71s both}
+.fz,.skc{animation:show .1s .55s backwards}
+.hs.stop .lg,.hs.stop .lg path{animation-play-state:paused}
+@supports (animation-timeline:view()){
+.pw{view-timeline:--pw block}
+.pw .ph2{animation:wipe2 linear both;animation-timeline:--pw;animation-range:entry 90% cover 56%}
+.asmw{view-timeline:--as block}
+.asm .a{animation:ga linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+.asm .b{animation:gb linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+.asm .c{animation:gc linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+}}
+@keyframes zoom{0%{opacity:0;transform:scale(.0824)}16%{opacity:1;transform:scale(.1176)}34%{transform:scale(.1176)}76%,100%{opacity:1;transform:scale(1)}}
+@keyframes gone{to{opacity:0}}
+@keyframes show{from{opacity:0}}
+@keyframes ink{from{stroke-dashoffset:1}}
+@keyframes ga{from{transform:translate(-60px,34px)}}
+@keyframes gb{from{transform:translate(44px,-70px)}}
+@keyframes gc{from{transform:translate(60px,52px)}}
+@keyframes node{from{transform:scale(0) rotate(-120deg)}}
+@keyframes wipe2{from{clip-path:polygon(-70% 0,-70% 0,0 100%,-70% 100%)}to{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}}
+</style>
+</helmet>
+<div id="top" style="--ac: {{ accent }}; --dp: {{ deep }}; background: #FFFFFF; min-height: 100%">
+<svg width="0" height="0" aria-hidden="true" style="position: absolute"><defs><clipPath id="rg" clipPathUnits="objectBoundingBox"><path transform="scale(0.0029429) translate(-251 -127.4)" d="M441.72 465.88C434.89 466.71 427.94 467.15 420.89 467.15C327.07 467.15 251.02 391.09 251.02 297.28C251.02 259.72 263.21 225.02 283.85 196.89ZM420.89 127.4C514.71 127.4 590.76 203.46 590.76 297.28C590.76 303.63 590.41 309.9 589.73 316.07L362.5 316.07L288.79 190.48C319.93 152.01 367.54 127.4 420.89 127.4ZM366.91 323.58L588.73 323.58C577.55 395.48 521.28 452.46 449.73 464.7Z"></path></clipPath><linearGradient id="rgg" gradientUnits="userSpaceOnUse" x1="219.9" y1="413.3" x2="621.8" y2="181.3"><stop offset="0" stop-color="#0ABAA6"></stop><stop offset="1" stop-color="#045B61"></stop></linearGradient></defs></svg>
+
+<!-- MOBILNÍ MENU -->
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div id="menu" class="menu dark" role="dialog" aria-modal="true" aria-label="Menu" tabindex="-1" onKeyDown="{{ menuKey }}">
+<div style="flex: 0 0 68px; display: flex; align-items: center; justify-content: space-between"><a class="logo" href="#top" onClick="{{ navClose }}" aria-label="RG Interiéry – úvod"><img src="../assets/logo/symbol.svg" alt="" width="34" height="34"><img src="../assets/logo/word-dark.svg" alt="" height="21" width="141"></a><button class="ib" type="button" aria-label="Zavřít menu" onClick="{{ closeMenu }}" style="margin-right: -12px"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 3 L19 19 M19 3 L3 19" stroke="currentColor" stroke-width="1.8"></path></svg></button></div>
+<nav aria-label="Hlavní navigace">
+<a href="#sluzby" onClick="{{ navClose }}">Služby</a>
+<a href="#realizace" onClick="{{ navClose }}">Realizace</a>
+<a href="#postup" onClick="{{ navClose }}">Jak&nbsp;pracujeme</a>
+<a href="#vzorkovna" onClick="{{ navClose }}">Vzorkovna</a>
+<a href="#kontakt" onClick="{{ navClose }}">Kontakt</a>
+</nav>
+<div style="margin-top: auto; padding-top: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0 0 6px; font-size: 16px; color: #C9C5BE">Konzultace a&nbsp;zaměření na&nbsp;místě zdarma.</p>
+<a class="btn" href="tel:+420606175889">Zavolat +420 606 175 889</a>
+<a class="btn" href="mailto:rg.interiery@email.cz" style="background: transparent; box-shadow: inset 0 0 0 1px rgba(255,255,255,.6)">rg.interiery@email.cz</a>
+</div>
+</div>
+</sc-if>
+
+<!-- HLAVIČKA -->
+<header class="wrap hdr">
+<a class="logo" href="#top" aria-label="RG Interiéry – úvod"><img src="../assets/logo/symbol.svg" alt="" width="40" height="40"><img src="../assets/logo/word-light.svg" alt="" height="25" width="167"></a>
+<nav aria-label="Hlavní navigace">
+<a class="navlink" href="#sluzby">Služby</a>
+<a class="navlink" href="#realizace">Realizace</a>
+<a class="navlink" href="#postup">Jak&nbsp;pracujeme</a>
+<a class="navlink" href="#vzorkovna">Vzorkovna</a>
+<a class="navlink" href="#kontakt">Kontakt</a>
+</nav>
+<div class="hdr-cta"><a class="navlink" href="tel:+420606175889" style="font-size: 15px; font-weight: 500; white-space: nowrap">+420 606 175 889</a><a class="btn" href="#kontakt">Nezávazná konzultace</a></div>
+<div class="hdr-mob"><a class="ib" href="tel:+420606175889" aria-label="Zavolat Radku Schmidovi, +420 606 175 889"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3 H9 L11 8 L8.5 9.5 A11 11 0 0 0 14.5 15.5 L16 13 L21 15 V19 A2 2 0 0 1 19 21 A16 16 0 0 1 3 5 A2 2 0 0 1 5 3 Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"></path></svg></a><button class="ib" type="button" aria-label="Otevřít menu" aria-expanded="{{ menuExpanded }}" aria-controls="menu" aria-haspopup="dialog" onClick="{{ openMenu }}"><svg width="24" height="14" viewBox="0 0 24 14" aria-hidden="true"><path d="M0 1 H24 M6 13 H24" stroke="currentColor" stroke-width="1.8"></path></svg></button></div>
+</header>
+
+<!-- HERO (rozvržení a&nbsp;fotka beze změny, k&nbsp;probrání) -->
+<section class="hs {{ hc }} wrap" style="padding-top: 12px">
+<div class="hero">
+<div class="hero-img">
+<img class="src src1" src="../assets/img/hero-1-skica.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%">
+<img class="src src2" src="../assets/img/hero-2-barevna-skica.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%">
+<img class="src src3" src="../assets/img/hero-3-vizualizace.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%">
+<div class="fz f5"><img src="../assets/img/hero-4-koupelna.jpg" alt="Koupelna s&nbsp;terazzem, volně stojící vanou a&nbsp;cihlově růžovým obkladem" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%"></div>
+<div class="fz f6"><img src="../assets/img/chodba.jpg" alt="Chodba rodinného domu se schodištěm, dubovými dveřmi a&nbsp;dubovou podlahou" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div class="fz f7"><img src="../assets/img/schodiste-niky.jpg" alt="Dřevěné schodiště se zábradlím z&nbsp;lanek a&nbsp;podsvícenými nikami" style="width: 100%; height: 100%; object-fit: cover; object-position: center 52%"></div>
+<div class="fz f8"><img src="../assets/img/kuchyn.jpg" alt="Kuchyň s&nbsp;antracitovými spodními skříňkami a&nbsp;horními v&nbsp;dubovém dekoru" style="width: 100%; height: 100%; object-fit: cover; object-position: center 40%"></div>
+<canvas class="skc" aria-hidden="true"></canvas><div class="xw" aria-hidden="true"><div class="xr"><img src="../assets/img/hero-2-barevna-skica.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%"></div></div><svg class="lg" viewBox="251 127.4 339.8 339.8" aria-hidden="true"><g fill="url(#rgg)"><path class="a" d="M441.72 465.88C434.89 466.71 427.94 467.15 420.89 467.15C327.07 467.15 251.02 391.09 251.02 297.28C251.02 259.72 263.21 225.02 283.85 196.89Z"></path><path class="b" d="M420.89 127.4C514.71 127.4 590.76 203.46 590.76 297.28C590.76 303.63 590.41 309.9 589.73 316.07L362.5 316.07L288.79 190.48C319.93 152.01 367.54 127.4 420.89 127.4Z"></path><path class="c" d="M366.91 323.58L588.73 323.58C577.55 395.48 521.28 452.46 449.73 464.7Z"></path></g></svg>
+<button class="hs-btn" type="button" aria-label="{{ hl }}" onClick="{{ hTog }}"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="{{ hd }}" fill="#1A1A1A"></path></svg></button>
+</div>
+<div class="hero-panel">
+<div class="hero-bar"></div>
+<p class="label" style="margin-bottom: 26px">Kompletní realizace interiérů · Ivančice a&nbsp;okolí</p>
+<h1 class="h1">Interiéry na&nbsp;klíč,<b>do&nbsp;posledního</b><b>detailu.</b></h1>
+<p class="lead" style="margin: 24px 0 32px; max-width: 30em">Koupelny, bytová jádra, podlahy, schodiště i&nbsp;dveře. Od&nbsp;zaměření a&nbsp;vizualizace až&nbsp;po&nbsp;předání hotového prostoru.</p>
+<div class="hero-act" style="display: flex; gap: 6px 28px; flex-wrap: wrap; align-items: center"><a class="btn k" href="#kontakt">Domluvit konzultaci zdarma</a><a class="more" href="#realizace">Prohlédnout realizace <svg class="ar" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M10.5 18H25M18.8 11.8L25 18L18.8 24.2"></path></svg></a></div>
+</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 16px"><svg class="ar dn" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 11.5V28M13.5 21.5L20 28L26.5 21.5"></path></svg><div class="hcs" style="font-size: 15px; line-height: 1.4; color: #5A5E61"><p class="c1">Realizace: chodba rodinného domu se&nbsp;schodištěm a&nbsp;dubovou podlahou</p><p class="s2">Realizace: koupelna s&nbsp;terazzem</p><p class="s3">Realizace: schodiště s&nbsp;podsvícenými nikami</p><p class="s4">Realizace: kuchyň v&nbsp;dubovém dekoru</p></div></div>
+</section>
+
+<!-- PŘEDNOSTI -->
+<section class="wrap facts" aria-label="Proč s&nbsp;námi">
+<p>Konzultace a&nbsp;zaměření na&nbsp;místě zdarma</p>
+<p>Návrh a&nbsp;vizualizace koupelny</p>
+<p>Vlastní vzorkovna materiálů v&nbsp;Ivančicích</p>
+<p>Třídění a&nbsp;ekologická likvidace odpadu</p>
+</section>
+
+<!-- ŘEMESLO & DETAIL -->
+<section class="wrap craft" aria-label="Řemeslo a&nbsp;detail">
+<p class="m craft-t"><span>Řemeslo</span><span><span style="display: inline; color: #B15724">&amp;</span> detail</span></p>
+<div class="craft-i rv"><img src="../assets/img/podlaha-prechod.jpg" alt="Přechod mezi dubovou podlahou a&nbsp;světlou stěrkou" style="width: 100%; height: 100%; object-fit: cover; object-position: center 62%"><div class="lp" aria-hidden="true"><img src="../assets/img/podlaha-prechod.jpg" alt=""></div></div>
+<p class="lead craft-p">Spára, lišta, přechod mezi podlahami. Právě na&nbsp;detailech se&nbsp;pozná dobře odvedené řemeslo.</p>
+</section>
+
+<!-- O&nbsp;NÁS -->
+<section class="ab grad asmw" style="color: #FFFFFF; position: relative; overflow: clip">
+<svg style="left: max(-120px, calc(50% - 840px)); top: 50%; width: 620px; height: 620px; margin-top: -310px" class="asm" viewBox="251 127.4 339.8 339.8" aria-hidden="true"><g fill="rgba(255,255,255,.17)"><path class="a" d="M441.72 465.88C434.89 466.71 427.94 467.15 420.89 467.15C327.07 467.15 251.02 391.09 251.02 297.28C251.02 259.72 263.21 225.02 283.85 196.89Z"></path><path class="b" d="M420.89 127.4C514.71 127.4 590.76 203.46 590.76 297.28C590.76 303.63 590.41 309.9 589.73 316.07L362.5 316.07L288.79 190.48C319.93 152.01 367.54 127.4 420.89 127.4Z"></path><path class="c" d="M366.91 323.58L588.73 323.58C577.55 395.48 521.28 452.46 449.73 464.7Z"></path></g></svg>
+<div class="wrap about"><div class="rv">
+<p class="label" style="color: #FFFFFF">O&nbsp;nás</p>
+<h2 class="h2" style="margin-bottom: 22px">Kompletní rekonstrukce.<b >Jedna zodpovědnost.</b></h2>
+<p class="lead" style="color: #FFFFFF; margin: 0 0 16px">Naší hlavní činností jsou rekonstrukce interiérů na&nbsp;klíč. Na&nbsp;každou oblast máme odborníky, kteří pracují tak, aby na&nbsp;sebe vše plynule navazovalo: od&nbsp;bouracích prací přes&nbsp;rozvody vody a&nbsp;elektřiny až&nbsp;po&nbsp;obklady, podlahy a&nbsp;dveře.</p>
+<p class="lead" style="color: #FFFFFF; font-size: 16px; margin: 0 0 24px">Vy řešíte výběr materiálů a&nbsp;podobu prostoru. Koordinaci řemesel, odvoz odpadu i&nbsp;úklid necháte na&nbsp;nás.</p>
+<p style="margin: 0; font-size: 15px; color: #FFFFFF"><span style="font-weight: 600; color: #FFFFFF">Radek Schmid</span>, majitel RG&nbsp;Interiéry</p>
+</div></div>
+</section>
+
+<!-- SLUŽBY -->
+<section id="sluzby">
+<div class="wrap sect" style="padding-bottom: 56px">
+<div class="head"><div><p class="label">Služby</p><h2 class="h2">Co pro&nbsp;vás <b>postavíme.</b></h2></div><p class="lead">Vše pod&nbsp;jednou střechou, od&nbsp;prvních bouracích prací až&nbsp;po&nbsp;poslední lištu.</p></div>
+<a class="svc rv" href="#kontakt">
+<div class="svc-img"><img src="../assets/img/koupelna-terazzo.jpg" alt="Koupelna s&nbsp;terazzem, volně stojící vanou a&nbsp;cihlově růžovým obkladem" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div class="svc-card"><div><h3>Koupelny</h3><p>Velkoformátové obklady, vizualizace a&nbsp;kompletní přestavba</p></div><svg width="32" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#B15724" stroke-width="1.7" fill="none"></path></svg></div>
+</a>
+<a class="svc rv" href="#kontakt">
+<div class="svc-img"><img src="../assets/img/krb.jpg" alt="Krb v&nbsp;betonovém vzhledu s&nbsp;černou deskou v&nbsp;novém interiéru" style="width: 100%; height: 100%; object-fit: cover; object-position: center 66%"></div>
+<div class="svc-card"><div><h3>Bytová jádra a&nbsp;interiéry</h3><p>Rekonstrukce na&nbsp;klíč včetně rozvodů vody, elektřiny a&nbsp;odvozu odpadu</p></div><svg width="32" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#B15724" stroke-width="1.7" fill="none"></path></svg></div>
+</a>
+<a class="svc rv" href="#kontakt">
+<div class="svc-img"><img src="../assets/img/schodiste-beton.jpg" alt="Schodiště s&nbsp;obkladem v&nbsp;betonovém vzhledu a&nbsp;černým zábradlím" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%"></div>
+<div class="svc-card"><div><h3>Podlahy a&nbsp;schodiště</h3><p>Vinyl, dřevo, dlažba, marmoleum i&nbsp;obklady schodů</p><p class="sup">Podlahy dodáváme od: <span class="todo">[doplnit po&nbsp;odsouhlasení]</span></p></div><svg width="32" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#B15724" stroke-width="1.7" fill="none"></path></svg></div>
+</a>
+</div>
+<div class="exw"><div class="wrap exs">
+<a class="ex rv" href="#kontakt"><div><h3>Dveře</h3><p>Dodání a&nbsp;montáž dveří, kování, obložek a&nbsp;pouzder</p><p class="sup">Dveře dodáváme od: <span class="todo">[doplnit po&nbsp;odsouhlasení]</span></p></div></a>
+<a class="ex rv" href="#kontakt"><div><h3>Sádrokartony</h3><p>Příčky, podhledy a&nbsp;niky s&nbsp;LED podsvícením</p></div></a>
+<a class="ex rv" href="#kontakt"><div><h3>Dekorační povrchy</h3><p>Stěrky, dekorativní omítky, tapety a&nbsp;kamenné obklady</p></div></a>
+<a class="ex rv" href="#kontakt"><div><h3>Nábytek na&nbsp;míru</h3><p>Zajistíme s&nbsp;prověřenou dílnou, vše domluvíte s&nbsp;námi</p></div></a>
+</div></div>
+</section>
+
+<!-- REALIZACE -->
+<section id="realizace" class="wrap sect">
+<div class="head"><div><p class="label">Realizace</p><h2 class="h2">Vybrané <b>realizace.</b></h2></div>
+<div class="fl" role="group" aria-label="Filtrovat realizace"><button type="button" aria-pressed="{{ fV }}" onClick="{{ sV }}">Vše</button><button type="button" aria-pressed="{{ fK }}" onClick="{{ sK }}">Koupelny</button><button type="button" aria-pressed="{{ fI }}" onClick="{{ sI }}">Interiéry</button></div></div>
+<div class="proj">
+<a class="tile a" href="Realizace.dc.html" style="display: {{ dK }}"><div><img src="../assets/img/umyvadlo-salvej.jpg" alt="Koupelna s&nbsp;obkladem v&nbsp;imitaci šedého kamene, kulatým LED zrcadlem a&nbsp;umyvadlem v&nbsp;odstínu šalvěje" style="width: 100%; height: 100%; object-fit: cover"></div><h3>Koupelna v&nbsp;šedém kameni</h3><span>Koupelna</span></a>
+<a class="tile " href="#realizace" style="display: {{ dI }}"><div><img src="../assets/img/schodiste-niky.jpg" alt="Dřevěné schodiště se zábradlím z&nbsp;lanek a&nbsp;podsvícenými nikami" style="width: 100%; height: 100%; object-fit: cover; object-position: center 40%"></div><h3>Schodiště s&nbsp;nikami</h3><span>Interiér</span></a>
+<a class="tile " href="#realizace" style="display: {{ dK }}"><div><img src="../assets/img/koupelna-terazzo.jpg" alt="Koupelna s&nbsp;terazzem, volně stojící vanou a&nbsp;cihlově růžovým obkladem" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%"></div><h3>Koupelna s&nbsp;terazzem</h3><span>Koupelna</span></a>
+<a class="tile " href="#realizace" style="display: {{ dI }}"><div><img src="../assets/img/kuchyn.jpg" alt="Kuchyň s&nbsp;antracitovými spodními skříňkami a&nbsp;horními v&nbsp;dubovém dekoru" style="width: 100%; height: 100%; object-fit: cover"></div><h3>Kuchyň v&nbsp;dubovém dekoru</h3><span>Interiér</span></a>
+<a class="tile " href="#realizace" style="display: {{ dK }}"><div><img src="../assets/img/sprcha-luxfery.jpg" alt="Koupelna se sprchou za stěnou ze skleněných luxfer" style="width: 100%; height: 100%; object-fit: cover"></div><h3>Sprcha za&nbsp;luxferami</h3><span>Koupelna</span></a>
+</div>
+</section>
+
+<!-- JAK PRACUJEME -->
+<section id="postup" style="background: #FFFFFF; overflow: clip">
+<div class="wrap sect">
+<div class="head"><div><p class="label">Jak&nbsp;pracujeme</p><h2 class="h2">Od&nbsp;první schůzky <b>až&nbsp;dlouho po&nbsp;předání.</b></h2></div></div>
+<div style="position: relative"><div class="line" aria-hidden="true"></div>
+<ol class="steps" role="list">
+<li class="rv"><h3>Konzultace a&nbsp;zaměření</h3><p>Přijedeme, zaměříme a&nbsp;probereme vaše představy. Zdarma.</p></li>
+<li class="rv"><h3>Cenová nabídka</h3><p>Podrobná a&nbsp;položková, s&nbsp;orientačními cenami materiálu. Ty se&nbsp;upřesní podle toho, co si&nbsp;vyberete.</p></li>
+<li class="rv"><h3>Návrh a&nbsp;vizualizace</h3><p>Jednoduchou vizualizaci koupelny připravíme sami. Na&nbsp;celý interiér rádi doporučíme designéry a&nbsp;architekty.</p></li>
+<li class="rv"><h3>Výběr materiálů</h3><p>Obklady, podlahy i&nbsp;dveře si&nbsp;osaháte u&nbsp;nás v&nbsp;Ivančicích, případně se&nbsp;potkáme ve&nbsp;vzorkovně dodavatele.</p></li>
+<li class="rv"><h3>Realizace</h3><p>Bourání, roztřídění a&nbsp;odvoz odpadu, pak jednotlivá řemesla plynule za&nbsp;sebou.</p></li>
+<li class="rv"><h3>Předání</h3><p>Předáme hotový a&nbsp;uklizený prostor. Tím to ale nekončí.</p></li>
+<li class="rv"><h3>Zůstáváme v&nbsp;kontaktu.</h3><p>Když budete něco potřebovat, ozvěte se&nbsp;i&nbsp;po&nbsp;letech.</p></li>
+</ol></div>
+</div>
+</section>
+
+<!-- VZORKOVNA -->
+<section id="vzorkovna" style="background: #FFFFFF">
+<div class="wrap sect vz">
+<div class="vz-t">
+<div><p class="label">Vzorkovna</p><h2 class="h2">Vybírejte naživo, <b>ne z&nbsp;katalogu.</b></h2></div>
+<p class="lead">Nevíte si&nbsp;rady? S&nbsp;výběrem obkladů, podlah i&nbsp;dveří vám rádi poradíme přímo v&nbsp;naší vzorkovně. Věnujeme se&nbsp;vám prakticky kdykoliv, po&nbsp;předchozí domluvě.</p>
+<div class="vz-i" style="flex: 1 1 auto"><img src="../assets/img/vzorkovna.jpg" alt="Vzorkovna RG Interiéry: police a&nbsp;nástěnka se vzorky terazza, lamel a&nbsp;vypínačů" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%"></div>
+<div class="vz-c">
+<div><p class="label">Adresa</p>Krumlovská 353/5<br>664 91 Ivančice</div>
+<div><p class="label">Domluvte si&nbsp;návštěvu</p>Klára Schmidová<br><a href="tel:+420728638818" style="font-weight: 600; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px">+420 728 638 818</a></div>
+</div>
+</div>
+<div class="vz-m">
+<div class="mats">
+<button class="flip {{ c0 }}" type="button" aria-pressed="{{ p0 }}" aria-label="Dekorativní stěrka: ukázat v&nbsp;realizaci" onClick="{{ t0 }}"><span class="in"><span class="fr"><img src="../assets/img/vzorek-sterka.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Dekorativní stěrka<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk"><img src="../assets/img/krb.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: center 30%"><span class="cap">Krb v&nbsp;betonovém vzhledu</span></span></span></button>
+<button class="flip {{ c1 }}" type="button" aria-pressed="{{ p1 }}" aria-label="Terazzo: ukázat v&nbsp;realizaci" onClick="{{ t1 }}"><span class="in"><span class="fr"><img src="../assets/img/vzorek-terazzo.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Terazzo<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk"><img src="../assets/img/koupelna-terazzo.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Koupelna s&nbsp;terazzem</span></span></span></button>
+<button class="flip {{ c2 }}" type="button" aria-pressed="{{ p2 }}" aria-label="Dubová podlaha: ukázat v&nbsp;realizaci" onClick="{{ t2 }}"><span class="in"><span class="fr"><img src="../assets/img/vzorek-dub.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: center 80%"><span class="cap">Dubová podlaha<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk"><img src="../assets/img/dub-chodba.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Dubová podlaha v&nbsp;chodbě</span></span></span></button>
+<button class="flip {{ c3 }}" type="button" aria-pressed="{{ p3 }}" aria-label="Dveře v&nbsp;dekoru dub: ukázat v&nbsp;realizaci" onClick="{{ t3 }}"><span class="in"><span class="fr"><img src="../assets/img/dvere-dub.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Dveře v&nbsp;dekoru dub<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk"><img src="../assets/img/chodba.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 72% center"><span class="cap">Chodba s&nbsp;dubovými dveřmi</span></span></span></button>
+<button class="flip {{ c4 }}" type="button" aria-pressed="{{ p4 }}" aria-label="Obklad a&nbsp;dlažba: ukázat v&nbsp;realizaci" onClick="{{ t4 }}"><span class="in"><span class="fr"><img src="../assets/img/vzorek-obklad.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%"><span class="cap">Obklad a&nbsp;dlažba<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk"><img src="../assets/img/umyvadlo-salvej.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover"><span class="cap">Koupelna v&nbsp;šedém kameni</span></span></span></button>
+<a class="flip" href="#sluzby" aria-label="Dekorativní lamely: přejít na službu Dekorační povrchy"><span class="in"><span class="fr"><img src="../assets/img/vzorek-lamely.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: center 70%"><span class="cap">Dekorativní lamely<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#D08A55" stroke-width="1.7" fill="none"></path></svg></span></span><span class="bk" style="background: #045B61"><span class="m" style="position: absolute; left: 14px; top: 16px; right: 14px; font-size: 26px; line-height: 1.08">Dekorační povrchy</span><span class="cap">Přejít na&nbsp;službu<svg width="24" height="13" viewBox="0 0 32 13" aria-hidden="true" style="flex: 0 0 auto"><path d="M0 6.5 H30 M24.5 1 L30 6.5 L24.5 12" stroke="#FFFFFF" stroke-width="1.7" fill="none"></path></svg></span></span></span></a>
+</div>
+<p style="margin: 14px 0 0; font-size: 15px; color: #45484A">Najeďte na&nbsp;vzorek nebo na&nbsp;něj klepněte a&nbsp;uvidíte ho v&nbsp;hotovém interiéru.</p>
+</div>
+</div>
+</section>
+
+<!-- REFERENCE -->
+<section class="rfw asmw" aria-labelledby="ref"><div class="wrap" style="padding-top: 60px; padding-bottom: 60px">
+<h2 id="ref" class="label" style="margin-bottom: 30px">Řekli o&nbsp;nás</h2>
+<div class="refs">
+<figure><blockquote>„Profesionalita, poradenství, spolehlivost, rychlost, ochota, komunikativní a&nbsp;milé vystupování celého týmu RG&nbsp;interiéry =&nbsp;100% spokojenost. Děkujeme a&nbsp;vřele doporučujeme.“</blockquote><figcaption>Romana Drápalová <span style="font-weight: 400; color: #5A5E61">· Ivančice</span></figcaption></figure>
+<figure><blockquote>„Firma RG-interiéry jsou spolehlí, jak&nbsp;řeknou tak&nbsp;příjdou na&nbsp;čas a&nbsp;vyhoví zákazníkovi...“</blockquote><figcaption>Standa Vandl</figcaption></figure>
+<figure><blockquote>„RG&nbsp;Interiéry nám doporučil soused a&nbsp;já je doporučuji dál.“</blockquote><figcaption>Jana Leinweberová</figcaption></figure>
+</div>
+</div></section>
+
+<!-- ZÁVĚR: jeden souvislý přechod -->
+<div class="end">
+<!-- INSTAGRAM -->
+<section class="igs" style="background: #F8F6F2"><div class="wrap" style="padding-top: 48px; padding-bottom: 52px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 4px 20px; flex-wrap: wrap; margin-bottom: 24px"><h2 class="m" style="margin: 0; font-size: 40px; line-height: 1.05">Ze&nbsp;stavby i&nbsp;zblízka</h2><a class="more" href="https://www.instagram.com/rginteriery/">@rginteriery na&nbsp;Instagramu <svg class="ar" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M10.5 18H25M18.8 11.8L25 18L18.8 24.2"></path></svg></a></div>
+<div class="ig">
+<div><img src="../assets/img/schodiste-sklo.jpg" alt="Schodiště se skleněným zábradlím" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div><img src="../assets/img/obyvak-krb.jpg" alt="Obývací pokoj s&nbsp;krbem a&nbsp;parketami" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div><img src="../assets/img/podsvicena-stena.jpg" alt="Podsvícená stěna v&nbsp;betonovém vzhledu" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div><img src="../assets/img/umyvadlo-rybi-kost.jpg" alt="Umyvadlo na dubové desce s&nbsp;obkladem rybí kost" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div><img src="../assets/img/klika.jpg" alt="Detail kliky na zelených dveřích" style="width: 100%; height: 100%; object-fit: cover"></div>
+</div>
+</div></section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="dark grad" style="color: #FFFFFF; position: relative; overflow: clip">
+<svg viewBox="251 127.4 339.8 339.8" aria-hidden="true" style="position: absolute; right: -7%; top: -150px; width: 760px; opacity: .07"><path fill="#FFFFFF" fill-rule="evenodd" d="M 420.89 127.4 C 514.71 127.4 590.76 203.46 590.76 297.28 C 590.76 303.63 590.41 309.9 589.73 316.07 C 461.89 316.07 470.05 316.07 362.5 316.07 L 366.91 323.58 L 588.73 323.58 C 577.55 395.48 521.28 452.46 449.73 464.7 L 288.79 190.48 C 319.93 152.01 367.54 127.4 420.89 127.4 Z M 441.72 465.88 C 434.89 466.71 427.94 467.15 420.89 467.15 C 327.07 467.15 251.02 391.09 251.02 297.28 C 251.02 259.72 263.21 225.02 283.85 196.89 Z M 441.72 465.88 "></path></svg>
+<div class="wrap kon">
+<div class="kon-h"><p class="label" style="color: #FFFFFF">Kontakt</p><h2>Plánujete přestavbu?<br>Ozvěte se&nbsp;nám.</h2></div>
+<div class="kon-l">
+<p class="lead" style="color: #FFFFFF">Konzultaci a&nbsp;zaměření na&nbsp;místě provádíme zdarma.</p>
+<div class="tels">
+<div><p class="label" style="color: #FFFFFF">Radek Schmid</p><a href="tel:+420606175889">+420 606 175 889</a></div>
+<div><p class="label" style="color: #FFFFFF">Klára Schmidová</p><a href="tel:+420728638818">+420 728 638 818</a></div>
+<div class="w2"><p class="label" style="color: #FFFFFF">E-mail</p><a href="mailto:rg.interiery@email.cz" style="text-transform: none">rg.interiery@email.cz</a></div>
+</div>
+<div class="ph" data-picture-slot="">Místo pro&nbsp;společnou fotku<br>Radka a&nbsp;Kláry</div>
+</div>
+<form>
+<fieldset class="w2"><legend>O&nbsp;jaký prostor jde</legend><div class="chips"><label class="chip"><input type="radio" name="prostor" value="Byt"><span>Byt</span></label><label class="chip"><input type="radio" name="prostor" value="Dům"><span>Dům</span></label><label class="chip"><input type="radio" name="prostor" value="Komerční prostor"><span>Komerční prostor</span></label></div></fieldset>
+<fieldset class="w2"><legend>Co plánujete (můžete vybrat víc)</legend><div class="chips"><label class="chip"><input type="checkbox" name="plan" value="Koupelna"><span>Koupelna</span></label><label class="chip"><input type="checkbox" name="plan" value="Bytové jádro"><span>Bytové jádro</span></label><label class="chip"><input type="checkbox" name="plan" value="Podlaha"><span>Podlaha</span></label><label class="chip"><input type="checkbox" name="plan" value="Dveře"><span>Dveře</span></label><label class="chip"><input type="checkbox" name="plan" value="Kompletní rekonstrukce"><span>Kompletní rekonstrukce</span></label><label class="chip"><input type="checkbox" name="plan" value="Nábytek na míru"><span>Nábytek na&nbsp;míru</span></label><label class="chip"><input type="checkbox" name="plan" value="Jiné"><span>Jiné</span></label></div></fieldset>
+<div class="field"><label for="f-jmeno">Jméno</label><input id="f-jmeno" type="text" autocomplete="name" placeholder="Vaše jméno"></div>
+<div class="field"><label for="f-tel">Telefon</label><input id="f-tel" type="tel" autocomplete="tel" placeholder="Vaše telefonní číslo"></div>
+<div class="field w2"><label for="f-mail">E-mail</label><input id="f-mail" type="email" autocomplete="email" placeholder="Váš e-mail"></div>
+<div class="field w2"><label for="f-zprava">Zpráva</label><textarea id="f-zprava" rows="3" placeholder="Popište stručně prostor a&nbsp;vaše představy"></textarea></div>
+<div class="w2" style="display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap"><span style="font-size: 13px; line-height: 1.5; max-width: 320px">Údaje použijeme jen k&nbsp;vyřízení vaší poptávky. Více v&nbsp;<a href="#ochrana-osobnich-udaju" style="color: #FFFFFF; text-underline-offset: 3px">zásadách ochrany osobních údajů</a>.</span><button class="btn w" type="button">Odeslat poptávku</button></div>
+</form>
+</div>
+</section>
+
+<!-- PATIČKA -->
+<footer class="dark" style="background: #1A1A1A"><div class="wrap">
+<div class="foot">
+<div><a class="logo" href="#top" aria-label="RG Interiéry – úvod"><img src="../assets/logo/symbol.svg" alt="" width="40" height="40"><img src="../assets/logo/word-dark.svg" alt="" height="25" width="167"></a><p class="tag" style="margin: 14px 0 0; max-width: 24em">Kompletní realizace a&nbsp;rekonstrukce interiérů s&nbsp;důrazem na&nbsp;detail.</p></div>
+<div><p class="label">Kontakt</p>Radek Schmid<a href="tel:+420606175889">+420 606 175 889</a>Klára Schmidová<a href="tel:+420728638818">+420 728 638 818</a></div>
+<div><p class="label">Vzorkovna</p>Krumlovská 353/5<br>664 91 Ivančice<br><span style="display: block; margin-top: 8px">Prakticky kdykoliv, po&nbsp;předchozí domluvě</span></div>
+<div class="soc"><p class="label">Sledujte nás</p><a href="https://www.instagram.com/rginteriery/">Instagram</a><a href="https://www.facebook.com/rginteriery/">Facebook</a></div>
+</div>
+<div class="legal"><span>© 2026 RG&nbsp;Interiéry · Radek Schmid · <span style="white-space: nowrap">IČO 75813955</span> · <span style="white-space: nowrap">DIČ CZ8308164029</span></span><a href="#ochrana-osobnich-udaju">Ochrana osobních údajů</a></div>
+</div></footer>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#06827E","options":["#06827E","#5B5A36","#7A3E2E","#1A1A1A"]},"$preview":{"width":1440,"height":8888}}'>
+class Component extends DCLogic {
+  // Jak pracujeme: krok, čára, další krok... a po chvíli znovu dokola; texty po prvním průchodu zůstávají čitelné
+  startSteps() {
+    const ol = document.querySelector('#postup .steps'); if (!ol || !window.IntersectionObserver) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const li = [...ol.children]; let i = 0, far = -1, timer = 0, vis = false, first = true;
+    ol.classList.add('seq');
+    const plan = (f, ms) => { clearTimeout(timer); timer = setTimeout(f, ms); };
+    const next = () => {
+      timer = 0; if (first ? i > far : !vis) return;
+      li[i].classList.add('on'); i++;
+      if (i < li.length) return plan(next, 850);
+      plan(again, 3200);
+    };
+    const again = () => { if (!vis) { timer = 0; return; } first = false; ol.classList.add('loop', 'wipe'); li.forEach((l) => l.classList.remove('on')); i = 0; plan(() => { ol.classList.remove('wipe'); plan(next, 60); }, 620); };
+    const wake = () => { if (!timer) { if (i >= li.length) again(); else next(); } };
+    const io = new IntersectionObserver((es) => { es.forEach((e) => { if (e.isIntersecting || e.boundingClientRect.top < 0) far = Math.max(far, li.indexOf(e.target)); }); wake(); }, { threshold: .25, rootMargin: '0px 0px -8% 0px' });
+    li.forEach((l) => io.observe(l));
+    const io2 = new IntersectionObserver((e) => { vis = e[0].isIntersecting; if (vis) wake(); }); io2.observe(ol);
+    this.offSteps = () => { io.disconnect(); io2.disconnect(); clearTimeout(timer); };
+  }
+  // Logo jako lupa na fotce řemesla: samo pomalu putuje, pod myší nebo prstem jde za ní
+  startLoupe() {
+    const box = document.querySelector('.craft-i'), lp = box && box.querySelector('.lp'); if (!lp) return;
+    const img = lp.querySelector('img'), calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let raf = 0, x = 0, y = 0, px = 0, py = 0, hot = 0, t = 0;
+    const draw = (now) => {
+      const W = box.clientWidth, H = box.clientHeight, mob = window.innerWidth < 700, d = mob ? 84 : 116; t = now / 1000;
+      const auto = now > hot, tx = auto ? W * .5 + Math.sin(t * .4) * W * .3 : px, ty = auto ? H * .5 + Math.sin(t * .63) * H * .2 : py;
+      if (!x) { x = tx; y = ty; } const k = auto ? .03 : .16; x += (tx - x) * k; y += (ty - y) * k;
+      lp.style.setProperty('--ms', d + 'px'); lp.style.setProperty('--mx', (x - d / 2) + 'px'); lp.style.setProperty('--my', (y - d / 2) + 'px');
+      img.style.transformOrigin = x + 'px ' + y + 'px'; img.style.transform = 'scale(1.7)';
+      if (raf && !calm) raf = requestAnimationFrame(draw);
+    };
+    const mv = (e) => { const r = box.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; hot = performance.now() + 1600; };
+    box.addEventListener('pointermove', mv); draw(0);
+    const io = new IntersectionObserver((e) => { cancelAnimationFrame(raf); raf = 0; if (e[0].isIntersecting && !calm) raf = requestAnimationFrame(draw); }); io.observe(box);
+    this.offLoupe = () => { io.disconnect(); cancelAnimationFrame(raf); box.removeEventListener('pointermove', mv); };
+  }
+  // Služby: nejdřív se odkryje fotka, pak box, název a popis; menší služby naskakují jedna po druhé
+  startServices() {
+    const L = [...document.querySelectorAll('.svc, .ex')]; if (!L.length || !window.IntersectionObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    L.forEach((l) => l.classList.add('pre'));
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .3 });
+    L.forEach((l) => io.observe(l)); this.offServices = () => io.disconnect();
+  }
+  // Vybrané realizace: po najetí na materiál se u kurzoru ukáže, co to je. Oblasti jsou v procentech fotky, aby seděly při každém ořezu.
+  startMaterials() {
+    const R = (a, b, c, d) => [[a, b], [c, b], [c, d], [a, d]];
+    const DATA = [
+      [ // koupelna v šedém kameni
+        ['Umyvadlová baterie, matná černá', [63, 66], R(54, 60, 72, 75)],
+        ['Kulaté zrcadlo s LED podsvícením', [51, 23], [[51, 2], [71, 8], [80, 23], [71, 38], [51, 45], [31, 38], [22, 23], [31, 8]]],
+        ['Vypínač a zásuvka, matná černá', [17, 51], R(12, 45, 23, 58)],
+        ['Keramické umyvadlo, odstín šalvěj', [45, 86], R(20, 74, 72, 98)],
+        ['Bílá deska pod umyvadlo', [86, 94], R(0, 86, 100, 100)],
+        ['Velkoformátový obklad v imitaci kamene', [40, 61], R(0, 0, 88, 86)]],
+      [ // schodiště s nikami
+        ['Podsvícené niky', [73, 55], R(53, 49, 94, 61)], ['Podsvícené niky', null, R(57, 21, 68, 43)], ['Podsvícené niky', null, R(77, 29, 100, 47)],
+        ['Dřevěné schodiště', [22, 60], [[0, 72], [5, 60], [23, 43], [41, 43], [41, 49], [0, 90]]],
+        ['Zábradlí z lanek', [17, 32], R(0, 0, 41, 62)],
+        ['Podlaha v dekoru dubu', [72, 95], [[10, 100], [42, 83], [100, 90], [100, 100]]]],
+      [ // koupelna s terazzem
+        ['Vanová baterie, matná černá', [24, 58], R(18, 48, 31, 62)],
+        ['Volně stojící vana', [32, 80], R(18, 62, 46, 92)],
+        ['Cihlově růžový obklad', [12, 17], [[0, 0], [16, 0], [28, 20], [28, 44], [0, 33]]],
+        ['Terazzo na stěně', [7, 52], [[0, 33], [31, 46], [31, 64], [18, 66], [18, 82], [0, 82]]],
+        ['Deska v terazzu', [86, 60], [[63, 56], [100, 51], [100, 66], [63, 64]]],
+        ['Skříňka v dekoru dřeva', [80, 80], [[57, 63], [75, 65], [100, 72], [100, 100], [92, 100], [57, 74]]],
+        ['Terazzo na podlaze', [55, 88], [[46, 70], [57, 70], [91, 100], [18, 100], [18, 92], [46, 92]]]],
+      [ // kuchyň v dubovém dekoru
+        ['Horní skříňky v dekoru dubu', [38, 16], [[0, 0], [30, 5], [74, 13], [74, 30], [0, 29]]],
+        ['Pracovní deska v imitaci kamene', [52, 60], [[0, 64], [50, 55], [83, 49], [100, 50], [100, 56], [0, 77]]],
+        ['Spodní skříňky, antracit', [52, 82], [[0, 77], [100, 56], [100, 86], [68, 100], [0, 100]]]],
+      [ // sprcha za luxferami
+        ['Stěna z luxfer', [84, 45], R(68, 18, 100, 80)],
+        ['Radiátor', [51, 46], R(48, 38, 56, 67)],
+        ['Velkoformátový obklad', [41, 40], R(31, 30, 68, 67)],
+        ['Velkoformátová dlažba', [50, 86], [[38, 67], [68, 67], [68, 100], [28, 100]]]]];
+    const inside = (x, y, p) => { let c = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > y) !== (p[j][1] > y) && x < (p[j][0] - p[i][0]) * (y - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c; return c; };
+    const off = [];
+    [...document.querySelectorAll('.proj .tile')].forEach((tile, n) => {
+      const box = tile.querySelector('div'), img = box && box.querySelector('img'), Z = DATA[n]; if (!img || !Z) return;
+      const mk = (c) => { const e = document.createElement('span'); e.className = c; e.setAttribute('aria-hidden', 'true'); box.appendChild(e); return e; };
+      const dots = Z.map((z) => z[1] ? mk('mdot') : null), tag = mk('mtag'); let cur = '';
+      const geo = () => { const W = box.clientWidth, H = box.clientHeight, w = img.naturalWidth || 1, h = img.naturalHeight || 1, k = Math.max(W / w, H / h), p = getComputedStyle(img).objectPosition.split(' ').map((v) => parseFloat(v) / 100); return { W, H, w: w * k, h: h * k, x: (W - w * k) * p[0], y: (H - h * k) * p[1] }; };
+      const lay = () => { const g = geo(); dots.forEach((d, i) => { if (!d) return; const x = g.x + Z[i][1][0] / 100 * g.w, y = g.y + Z[i][1][1] / 100 * g.h; d.style.left = x + 'px'; d.style.top = y + 'px'; d.hidden = x < 14 || y < 14 || x > g.W - 14 || y > g.H - 14; }); };
+      const hide = () => { cur = ''; tag.classList.remove('on'); dots.forEach((d) => d && d.classList.remove('on')); };
+      const show = (e) => {
+        const r = box.getBoundingClientRect(), g = geo(), mx = e.clientX - r.left, my = e.clientY - r.top, x = (mx - g.x) / g.w * 100, y = (my - g.y) / g.h * 100, i = Z.findIndex((z) => inside(x, y, z[2]));
+        if (i < 0) { hide(); return false; }
+        if (cur !== Z[i][0]) { cur = Z[i][0]; tag.textContent = cur.replace(/ ([vszaiouk]) /g, ' $1\u00a0'); dots.forEach((d, j) => d && d.classList.toggle('on', Z[j][0] === cur)); }
+        const tw = tag.offsetWidth, th = tag.offsetHeight; tag.style.left = Math.max(8, Math.min(g.W - tw - 8, mx - tw / 2)) + 'px'; tag.style.top = (my - th - 18 < 8 ? my + 26 : my - th - 18) + 'px'; tag.classList.add('on'); return true;
+      };
+      let touch = false; const mv = (e) => { if (e.pointerType === 'mouse') show(e); }, dn = (e) => { touch = e.pointerType !== 'mouse'; };
+      const ck = (e) => { if (!touch) return; const was = cur; if (show(e) && cur !== was) e.preventDefault(); }; // na mobilu první klepnutí ukáže materiál, druhé otevře odkaz
+      box.addEventListener('pointermove', mv); box.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hide(); }); box.addEventListener('pointerdown', dn); tile.addEventListener('click', ck, true);
+      const ro = new ResizeObserver(lay); ro.observe(box); img.addEventListener('load', lay); lay(); off.push(() => ro.disconnect());
+    });
+    this.offMaterials = () => off.forEach((f) => f());
+  }
+  // Úvodní animace: neviditelná ruka kreslí skicu, štětec ji vybarví, pak vizualizace, hotová koupelna a další realizace
+  componentDidMount() {
+    this.startSteps(); this.startLoupe(); this.startServices(); this.startMaterials();
+    const box = document.querySelector('.hero-img'); const cv = box && box.querySelector('.skc');
+    if (!cv || !cv.getContext) return;
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const q = (s) => box.querySelector(s), src = [1, 2, 3].map((i) => q('.src' + i)), shots = [5, 6, 7, 8].map((i) => q('.f' + i));
+    const hs = box.closest('.hs') || document, caps = ['s2', 'c1', 's3', 's4'].map((c) => hs.querySelector('.hcs .' + c));
+    const DATA = '353 0 229 341 2 6 0 77 -5 7 -27 0 -17 -15 -4 -1 -15 -17 -398 -380 -16 -18|195 0 4 7 235 259 147 159|552 432 5 232 -14 1 -6 -245|584 348 5 3 13 19 387 -6|1051 257 -61 108 0 119 2 2 -2 4 0 53 3 3 -3 3 -2 200|1054 752 3 -503|1151 559 25 -7 422 -151|1260 703 0 -10 -7 -1 -1 -43 -3 -9 -13 -12 -6 -17 4 -17 8 -7 12 -2 11 3 10 12 4 12 0 12 -3 8 -7 6 -2 8 -2 46 -4 1 -8 12 1 7 5 5 0 7 -2 2 -2 25 -8 40|1292 808 5 8 -1 4 -12 5 -3 4 -38 6 -48 3 -68 0 -106 -7 -64 -9 -35 -9 -41 -45 -2 -8|693 806 -1 -18 -14 -5 -2 11 7 10 0 26 -2 3 2 13 -37 49 -9 8 -32 0 -2 -2 -4 2 -44 47 -5 1 -11 13 -13 9 -1 4 -216 221|329 1198 198 -213 -5 -147 4 -14 -3 -5 -11 1 -13 9 -499 235|0 1087 507 -254 7 0 4 -4 6 -1|521 837 -7 0 -12 9 -118 63 -3 5 -16 2 -304 163 -10 3 -2 10 7 106|51 1093 12 -4 297 -163 2 -4 9 -2 3 -5|360 635 148 15 3 82 -510 89|0 920 329 -103 11 0 14 -7 165 -47 107 1 6 5 5 -5 35 -16 4 -4 4 0 2 2 0 30 -3 6|354 633 -2 -56 8 -5 18 -1 12 -5 5 -8 13 -9 8 -17 0 -19 -13 -22 -21 -21 -27 -16 -28 -8 -17 0 -18 7 -9 9 -5 13 0 21 4 10 0 13 13 21 24 21 24 10 9 1 6 6 1 56 -358 -34 -1 -2|1101 757 -52 -5 -83 -2 -57 3 -35 6 -4 8 8 78 14 62 19 57 30 74 10 16 9 9 32 20 51 17 52 7 52 -2 32 -8 21 -11 29 -30 26 -37 15 -4 8 -5 0 -15 3 -3 3 -16 -1 -16 6 -8 2 -21 13 -55 6 -46 0 -14 -11 -9 -8 0 -17 -8 -12 -1 -15 -6 -11 -1 -134 -34 2 -179 46 -18 3 -314 192 -246|1597 984 -98 1 -107 7 -43 9 -22 11 -5 5 -5 12 2 17 -2 15 4 19 19 60 29 58|754 165 28 4 18 14 2 5 -1 23 -8 11 -14 6 -23 2 -18 -4 -17 -12 -2 -8 1 -24 8 -8 11 -6 14 -2|753 184 23 2 24 13|779 332 21 2 5 4 0 4 -10 6 -19 0 -10 -5 0 -4 4 -4 8 -2|923 319 0 61 3 3 1 7 20 3 6 4 0 6 -13 6 -13 2 -22 -1 -13 -6 0 -5 11 -6 23 -3|1006 473 -2 3 2 1 -1 53 -6 3 -1 13 16 9 6 20 4 4 0 6 7 1 1 25 -3 49 -6 29 -7 13 -1 7 1 41|1017 699 -4 -2 -2 -40 5 -5 0 -8 -7 -1|991 608 10 -2 9 2 6 6 2 -2 -1 -7 3 -3 0 -15 3 -2 3 -9 -9 -34 -11 -12|1006 552 -1 35 11 17 -2 4 -3 0|1104 712 11 3 8 -9 4 -1 45 -1 3 6 5 0 4 -7 -1 -8 -4 -5 -3 0|1201 704 1 5 17 18 8 1 6 -5 5 -13 -1 -24 -9 -14 -6 -1|1217 673 -7 9 -3 19|1218 703 -21 1 -3 3 1 9 26 2 3 -3 0 -8 -5 -5 1 -4|1260 717 4 -4 9 0 11 9 6 0 5 -5 3 -8 -1 -16 -7 -10 -4 -1|1278 692 9 2 2 11 -3 7 -13 4 0 10 -4 4 3 16 -3 3 -2 15 4 6 0 7 4 2 -1 7 -4 1 0 7 3 4|1289 954 2 2 0 11 -4 22 -3 3 0 6 -12 10 -4 15 40 33 8 4|1318 1047 4 1 23 25 43 28 35 17 78 29 96 24|1251 1027 2 0 5 -16 20 -43 4 -3|1165 697 -37 0|1250 640 9 0 7 -3 5 -13 0 -9 -4 -12 -14 -16|1152 246 -32 0|1119 247 -49 0|530 415 5 249 -25 -2|557 666 31 2 2 2 1 73 -58 15 -5 4|511 819 -168 -2|329 816 -2 -50|409 752 2 40|514 836 0 -2 19 -5 25 -13 12 -13 14 -4 4 -6 38 -19 4 0 1 -4|632 774 3 3 0 90 2 2 2 30|634 867 -31 33|684 845 193 0|921 813 -5 1 -11 -6 -26 -32 -7 -5|673 744 -81 -1|578 792 -6 4 -2 6 -9 8 -6 -1 -29 14|394 558 -24 1 -28 -7 -24 -13 -28 -27 -7 -3|171 519 27 0 8 3 10 11 3 12 -6 3 -5 -1 -13 -15 -49 2 -5 6 -1 24 3 48|125 610 -1 -32|113 557 1 10 -3 6 -18 -1 -7 -9 1 -6 9 -6 17 5 10 0 1 -19 8 -12';
+    const strokes = DATA.split('|').map((s) => {
+      const n = s.split(' ').map(Number), p = [[n[0], n[1]]];
+      for (let i = 2; i < n.length; i += 2) p.push([p[p.length - 1][0] + n[i], p[p.length - 1][1] + n[i + 1]]);
+      const c = [0]; for (let i = 1; i < p.length; i++) c.push(c[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]));
+      return { p, c, len: c[c.length - 1], x: p.reduce((a, b) => a + b[0], 0) / p.length };
+    });
+    const zig = (rows, step, amp, y0, dy) => { // plynulé tahy tam a zpět
+      const p = []; for (let r = 0; r < rows; r++) for (let k = 0; k * step <= 1760; k++) { const x = r % 2 ? 1680 - k * step : -80 + k * step; p.push([x + (k % 2 ? amp * .45 : 0), y0 + r * dy + (k % 2 ? -amp / 2 : amp / 2)]); }
+      const c = [0]; for (let i = 1; i < p.length; i++) c.push(c[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1])); return { p, c, len: c[c.length - 1] };
+    };
+    const shade = zig(6, 26, 240, 90, 205), paint = [];
+    for (let r = 0; r < 9; r++) { const y = 30 + r * 142, p = []; for (let k = 0; k <= 24; k++) { const x = -90 + k * 74; p.push([x, y + Math.sin(k * .8 + r * 2.1) * 16 + (k - 12) * -2.2]); } if (r % 2) p.reverse(); const c = [0]; for (let i = 1; i < p.length; i++) c.push(c[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1])); paint.push({ p, c, len: c[c.length - 1] }); }
+    const mk = () => document.createElement('canvas'), M = mk(), M2 = mk(), T = mk(), g = cv.getContext('2d'), m = M.getContext('2d'), m2 = M2.getContext('2d'), tt = T.getContext('2d');
+    let W = 0, H = 0, S = 1, ox = 0, oy = 0, plan = [], t = 0, last = 0, raf = 0, seen = true, ready = false, done = {}, still = '';
+    const ease = (u) => u < 0 ? 0 : u > 1 ? 1 : u * u * (3 - 2 * u);
+    // časy v sekundách: zhruba za 4,5 s je hotová fotka, pak přijede box s textem; D = délky jednotlivých proměn
+    const A = { draw: .6, shade: 1.4, color: 1.55, viz: 3.1, photo: 3.6, s2: 9.2, s3: 12.8, s4: 16.4, back: 20, end: 20.8 };
+    const D = { shade: .1, color: 1.15, viz: .48, photo: .65 }, FIN = A.photo + D.photo;
+    const schedule = (list, from, to) => { // delší tah trvá déle, mezi tahy se ruka zvedne
+      const w = list.map((s) => 130 + s.len), sum = w.reduce((a, b) => a + b, 0); let x = from;
+      list.forEach((s, i) => { const d = w[i] / sum * (to - from); plan.push({ s, a: x + d * .1, b: x + d }); x += d; });
+    };
+    const resize = () => {
+      const r = box.getBoundingClientRect(), cw = box.clientWidth, ch = box.clientHeight; if (!cw || !ch) return;
+      const k = Math.min(2, Math.max(1, window.devicePixelRatio || 1), 2000 / cw); W = Math.round(cw * k); H = Math.round(ch * k);
+      [cv, M, M2, T].forEach((c) => { c.width = W; c.height = H; });
+      S = Math.max(W / 1600, H / 1200); const pos = (getComputedStyle(src[0]).objectPosition || '50% 50%').split(' ').map((v) => parseFloat(v) / 100);
+      ox = (W - 1600 * S) * (isNaN(pos[0]) ? .5 : pos[0]); oy = (H - 1200 * S) * (isNaN(pos[1]) ? .5 : pos[1]);
+      plan = [];
+      if (cw > 600) { schedule(strokes.filter((s) => s.x > 600), A.draw, A.shade); schedule(strokes.filter((s) => s.x <= 600), A.draw, A.shade); } else schedule(strokes, A.draw, A.shade);
+      reset();
+    };
+    const reset = () => { m.clearRect(0, 0, W, H); m2.clearRect(0, 0, W, H); done = {}; still = ''; };
+    const trace = (c, s, from, to, width) => { // dokreslí úsek tahu
+      if (to <= from) return; c.beginPath(); let on = false;
+      const at = (l) => { let i = 1; while (i < s.c.length - 1 && s.c[i] < l) i++; const u = (l - s.c[i - 1]) / (s.c[i] - s.c[i - 1] || 1); return [s.p[i - 1][0] + (s.p[i][0] - s.p[i - 1][0]) * u, s.p[i - 1][1] + (s.p[i][1] - s.p[i - 1][1]) * u, i]; };
+      const a = at(from), z = at(to), P = (p) => { const x = ox + p[0] * S, y = oy + p[1] * S; if (on) c.lineTo(x, y); else { c.moveTo(x, y); on = true; } };
+      P(a); for (let i = a[2]; i < z[2]; i++) P(s.p[i]); P(z); c.lineWidth = width * S; c.lineCap = 'round'; c.lineJoin = 'round'; c.strokeStyle = '#000'; c.stroke();
+    };
+    const adv = (key, c, s, u, width) => { const to = s.len * u, from = done[key] || 0; if (to > from) { trace(c, s, from, to, width); done[key] = to; } };
+    const put = (c, img) => c.drawImage(img, ox, oy, 1600 * S, 1200 * S);
+    const masked = (img, mask) => { tt.globalCompositeOperation = 'source-over'; tt.clearRect(0, 0, W, H); tt.drawImage(mask, 0, 0); tt.globalCompositeOperation = 'source-in'; put(tt, img); g.drawImage(T, 0, 0); };
+    const sweep = (img, u) => { // měkký přechod bez viditelné hrany
+      if (u >= 1) return put(g, img); const w = W * .9, x = -w + (W + w) * u, l = tt.createLinearGradient(x, 0, x + w, H * .25);
+      for (let i = 0; i <= 8; i++) l.addColorStop(i / 8, 'rgba(0,0,0,' + (1 - ease(i / 8)) + ')');
+      tt.globalCompositeOperation = 'source-over'; tt.clearRect(0, 0, W, H); tt.fillStyle = l; tt.fillRect(0, 0, W, H); tt.globalCompositeOperation = 'source-in'; put(tt, img); g.drawImage(T, 0, 0);
+    };
+    const frame = () => {
+      const key = t < A.draw ? 'p' : t > A.color + D.color + .1 && t < A.viz ? 'c' : t > A.viz + D.viz + .02 && t < A.photo ? 'v' : t > FIN && t < A.back ? 'f' : '';
+      const back = t >= A.back;
+      cv.style.opacity = back ? ease((t - A.back) / .7) : t > FIN ? 0 : 1;
+      const cap = t < A.s2 || back ? 0 : t < A.s3 ? 1 : t < A.s4 ? 2 : 3;
+      caps.forEach((c, i) => { if (c) c.style.opacity = i === cap ? 1 : 0; });
+      shots.forEach((f, i) => { if (i) f.style.opacity = ease((t - [0, A.s2, A.s3, A.s4][i]) / 1); });
+      if (key && key === still) return; still = key;
+      g.globalCompositeOperation = 'source-over'; g.fillStyle = '#F8F6F2'; g.fillRect(0, 0, W, H);
+      if (back || t < A.draw) return;
+      if (t < A.color + D.color + .09) {
+        plan.forEach((e, i) => { if (t > e.a) adv('s' + i, m, e.s, ease((t - e.a) / (e.b - e.a)), 13); });
+        if (t > A.shade) adv('sh', m, shade, Math.min(1, (t - A.shade) / D.shade), 62);
+        if (t > A.shade + D.shade + .02) put(g, src[0]); else masked(src[0], M);
+        if (t > A.color) {
+          const d = D.color / paint.length;
+          paint.forEach((s, r) => { const u = ease((t - A.color - r * d) / d); if (u > 0) for (let b = 0; b < 9; b++) { const k = 'c' + r + b, off = { p: s.p.map((p) => [p[0], p[1] + (b - 4) * 21]), c: s.c, len: s.len }; adv(k, m2, off, Math.min(1, Math.max(0, u * 1.12 - ((b * 7 + r * 3) % 9) * .013)), 30 + (b * 5) % 9); } });
+          if (t > A.color + D.color + .03) put(g, src[1]); else masked(src[1], M2);
+        }
+        return;
+      }
+      put(g, src[1]); if (t > A.viz) sweep(src[2], (t - A.viz) / D.viz); if (t > A.photo) sweep(shots[0].querySelector('img') || src[2], (t - A.photo) / D.photo);
+    };
+    // průzor: pohyb myši nebo prstu po hotové koupelně odkryje ve tvaru loga barevnou skicu, ze které vznikla
+    const xr = q('.xr'), hero = box.parentElement; let hot = 0, lx = 0, ly = 0, gx = 0, gy = 0, ls = 0;
+    const move = (e) => { const r = box.getBoundingClientRect(); gx = e.clientX - r.left; gy = e.clientY - r.top; if (!ls) { lx = gx; ly = gy; } hot = performance.now() + (e.pointerType === 'mouse' ? 1500 : 900); };
+    hero.addEventListener('pointermove', move); hero.addEventListener('pointerleave', () => { hot = 0; });
+    const lens = (now) => {
+      const on = now < hot && t > FIN && t < A.s2, max = box.clientWidth < 700 ? 160 : 300;
+      ls += ((on ? max : 0) - ls) * .14; if (ls < 1) ls = 0; lx += (gx - lx) * .18; ly += (gy - ly) * .18;
+      xr.style.setProperty('--ms', ls + 'px'); xr.style.setProperty('--mx', (lx - ls / 2) + 'px'); xr.style.setProperty('--my', (ly - ls / 2) + 'px'); return on;
+    };
+    // box s textem počká na hotovou fotku a pak přijede z boku; pojistka ho ukáže i při pomalém načítání, pozastavení nebo ovládání klávesnicí
+    const area = box.closest('.hs') || hero; let shown = false, guard = 0;
+    const reveal = () => { if (shown) return; shown = true; clearTimeout(guard); area.classList.add('ready'); };
+    if (!mq.matches && !location.hash) { area.classList.add('intro'); guard = setTimeout(reveal, 7500); area.addEventListener('focusin', reveal); window.addEventListener('scroll', reveal, { once: true, passive: true }); } else shown = true;
+    const loop = (now) => {
+      raf = requestAnimationFrame(loop); const dt = Math.min(.1, (now - last) / 1000 || 0); last = now;
+      if (!ready || !seen || (this.state && this.state.stop)) return;
+      if (!lens(now)) t += dt;
+      if (t > FIN - .1) reveal();
+      if (t >= A.end) { t = A.draw; reset(); }
+      frame();
+    };
+    const start = () => { if (raf) return; resize(); cv.style.display = 'block'; last = performance.now(); raf = requestAnimationFrame(loop); };
+    const stop = () => { cancelAnimationFrame(raf); raf = 0; cv.style.display = 'none'; shots.forEach((f, i) => { f.style.opacity = i ? 0 : 1; }); caps.forEach((c, i) => { if (c) c.style.opacity = i ? 0 : 1; }); };
+    const go = () => { if (mq.matches) stop(); else start(); };
+    this.seek = (v) => { t = v; reset(); frame(); };
+    const ro = new ResizeObserver(() => { if (raf && (Math.abs(cv.clientWidth - box.clientWidth) > 0 || !W || Math.abs(W / H - box.clientWidth / box.clientHeight) > .01)) resize(); }); ro.observe(box);
+    const io = new IntersectionObserver((e) => { seen = e[0].isIntersecting; }); io.observe(box);
+    mq.addEventListener('change', go);
+    this.off = () => { cancelAnimationFrame(raf); clearTimeout(guard); window.removeEventListener('scroll', reveal); ro.disconnect(); io.disconnect(); mq.removeEventListener('change', go); };
+    Promise.all([...src, shots[0].querySelector('img')].map((i) => i.decode ? i.decode().catch(() => {}) : 0)).then(() => { ready = src.every((i) => i.naturalWidth); if (ready) go(); else reveal(); });
+  }
+  componentWillUnmount() { if (this.off) this.off(); if (this.offSteps) this.offSteps(); if (this.offLoupe) this.offLoupe(); if (this.offServices) this.offServices(); if (this.offMaterials) this.offMaterials(); }
+  renderVals() {
+    const s = this.state || {};
+    const accent = this.props.accent ?? '#06827E';
+    const open = !!s.menuOpen;
+    const close = () => { this.setState({ menuOpen: false }); setTimeout(() => { const t = document.querySelector('[aria-controls="menu"]'); if (t) t.focus(); }, 0); };
+    const f = s.filter || 'V';
+    const flips = {};
+    [0, 1, 2, 3, 4].forEach((i) => {
+      const on = !!s['m' + i];
+      flips['c' + i] = on ? 'on' : '';
+      flips['p' + i] = on ? 'true' : 'false';
+      flips['t' + i] = () => this.setState({ ['m' + i]: !on });
+    });
+    return {
+      accent,
+      deep: accent.toUpperCase() === '#06827E' ? '#045B61' : accent,
+      menuOpen: open,
+      menuExpanded: open ? 'true' : 'false',
+      openMenu: () => { this.setState({ menuOpen: true }); setTimeout(() => { const c = document.querySelector('#menu button'); if (c) c.focus(); }, 0); },
+      closeMenu: close,
+      navClose: () => this.setState({ menuOpen: false }),
+      menuKey: (e) => { if (e.key === 'Escape') close(); },
+      ...flips,
+      hc: s.stop ? 'stop' : '',
+      hl: s.stop ? 'Spustit střídání fotek' : 'Pozastavit střídání fotek',
+      hd: s.stop ? 'M2 0 L13 7 L2 14 Z' : 'M1 0 H5 V14 H1 Z M9 0 H13 V14 H9 Z',
+      hTog: () => this.setState({ stop: !s.stop }),
+      dK: f === 'I' ? 'none' : 'flex',
+      dI: f === 'K' ? 'none' : 'flex',
+      fV: f === 'V' ? 'true' : 'false',
+      fK: f === 'K' ? 'true' : 'false',
+      fI: f === 'I' ? 'true' : 'false',
+      sV: () => this.setState({ filter: 'V' }),
+      sK: () => this.setState({ filter: 'K' }),
+      sI: () => this.setState({ filter: 'I' })
+    };
+  }
+}
+</script>
+</body>
+</html>

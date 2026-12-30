@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>RG Interiéry – vizuální směr</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Mohave';src:url(../assets/fonts/mohave-latin-ext-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+100-24F,U+2C7,U+1E80-1EFF}
+@font-face{font-family:'Mohave';src:url(../assets/fonts/mohave-latin-wght-normal.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+0-FF,U+2010-2044,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Kumbh Sans';src:url(../assets/fonts/kumbh-sans-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+100-24F,U+2C7,U+1E80-1EFF}
+@font-face{font-family:'Kumbh Sans';src:url(../assets/fonts/kumbh-sans-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+2010-2044,U+20AC,U+2122,U+2212}
+body{margin:0;background:#ECE8E1;color:#1A1A1A;font-family:'Kumbh Sans',system-ui,sans-serif;font-weight:350;-webkit-font-smoothing:antialiased}
+a{color:#1A1A1A}a:hover{color:#045B61}
+img{display:block}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid #045B61;outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#FFFFFF}
+.wrap{max-width:1320px;margin:0 auto;padding-left:clamp(16px,4vw,56px);padding-right:clamp(16px,4vw,56px);box-sizing:border-box}
+.label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin:0;color:var(--dp,#045B61)}
+.m{font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;font-kerning:normal}
+.h2{font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.012em;margin:14px 0 0;font-size:clamp(44px,4.5vw,64px);line-height:1.1}
+.h2 b,.h1 b{display:block;font-weight:400;color:var(--ac,#06827E)}
+.lead{margin:0;font-size:18px;line-height:1.6;color:#45484A;font-weight:350}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;box-sizing:border-box;text-decoration:none;font-size:15px;font-weight:600;border:0;cursor:pointer;background:var(--ac,#06827E);color:#FFFFFF;transition:background .2s}
+.btn:hover{background:#045B61;color:#FFFFFF}
+.btn.k{background:#1A1A1A}.btn.k:hover{background:#045B61}
+.btn.w{background:#FFFFFF;color:#1A1A1A}.btn.w:hover{background:#ECE8E1;color:#1A1A1A}
+.btn.o{background:transparent;color:#1A1A1A;box-shadow:inset 0 0 0 1px #1A1A1A}.btn.o:hover{background:#1A1A1A;color:#FFFFFF}
+.more{font-size:15px;font-weight:600;text-decoration:none;display:inline-flex;gap:12px;align-items:center;min-height:44px}
+.todo{border-bottom:1px dashed currentColor}
+.logo{display:flex;align-items:center;gap:15px;text-decoration:none}
+
+/* ===== VZHLED: jen barvy, sklo, přechody a animace; rozložení a texty jsou původní ===== */
+.label{letter-spacing:0;text-transform:none;font-size:16px;line-height:15px;font-weight:600}
+.h2 b,.h1 b,.det1 b{color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text;padding-top:.14em;margin-top:-.14em}
+.dark .h2 b{color:#FFFFFF;background:none}
+.label{color:#A04E1E}
+.hero-act .btn.k{background:linear-gradient(100deg,rgba(4,91,97,.8),rgba(4,96,101,.74));-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.hero-act .btn.k:hover{background:rgba(4,91,97,.94)}
+.btn,.btn.k{border-radius:999px;background:linear-gradient(100deg,#06827E,#045B61 55%,#06827E);background-size:200% 100%;transition:background-position .6s ease,background-color .3s}
+.btn:hover,.btn.k:hover{background:linear-gradient(100deg,#06827E,#045B61 55%,#06827E);background-size:200% 100%;background-position:100% 0}
+.btn.w{background:#FFFFFF;color:#045B61}.btn.w:hover{background:#ECE8E1;color:#045B61}
+.vz-c .label{line-height:19px;margin-top:-2px;margin-bottom:4px}
+.todo{border-bottom:0;background:rgba(177,87,36,.12);padding:0 .3em}
+.dark .todo{background:rgba(208,138,85,.2)}
+.svc-card > svg,.cap > svg{display:none}
+.hero-bar{display:none}
+.hero-panel{background:rgba(248,246,242,.74);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 18px 50px rgba(3,63,69,.09)}
+.facts{position:relative;isolation:isolate;gap:0;padding-top:28px;padding-bottom:64px}
+.facts::before{content:"";position:absolute;z-index:-1;top:28px;bottom:64px;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);border-radius:4px;background:linear-gradient(100deg,#045B61,#06827E 70%,#089A90)}
+.facts p{border:0;padding:34px 28px 34px 32px;font-size:20px;line-height:1.35;font-weight:600;color:#FFFFFF}
+.refs figure{border-top-color:transparent}
+.grad{background:linear-gradient(118deg,#033F45,#045B61 32%,#06827E 70%,#0ABAA6 120%)}
+/* úvodní fotka: symbol loga se otevře a v něm jde prostor od skici po hotovou realizaci */
+.hero-img{--h:620px;--d:calc(var(--h) * .587);--x:46%}
+.fz,.skc,.src{position:absolute;inset:0;width:100%;height:100%}
+.src{opacity:0;object-fit:cover}
+.f6,.f7,.f8,.hcs .c1{opacity:0}.hcs .s2{opacity:1}
+.skc{display:none;z-index:1}
+.lg{position:absolute;z-index:2;width:2040px;height:2040px;left:calc(var(--x) + var(--d) * .566 + 6px);top:calc(56.6% + 5px);margin:-1154.6px 0 0 -683.4px;transform-origin:33.5% 56.6%;opacity:0;pointer-events:none}
+.hs-btn{z-index:3;right:14px;bottom:14px;border-radius:50%;background:rgba(248,246,242,.72);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5)}
+.hs-btn:hover{background:#FFFFFF}
+/* další služby na světlém podkladu, bez dělicích čar */
+.exs{gap:0 40px;padding-top:28px;padding-bottom:72px}
+.ex,.ex:hover{color:#1A1A1A;border:0;padding-left:0;padding-right:0}
+.ex:hover h3{color:#045B61}
+.ex p{color:#45484A}.ex p.sup{color:#A04E1E}
+.exw .todo{background:rgba(177,87,36,.12)}
+.svc-card{background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5)}
+.pw{position:relative}
+.pw > img,.pw .ph2,.pw .ph2 img{position:absolute;inset:0}.pw .ph2{overflow:hidden}
+.fl button{border-color:transparent;border-radius:999px;background:rgba(6,130,126,.1);transition:background .3s}
+.fl button:hover{background:rgba(6,130,126,.2)}
+.fl button[aria-pressed="true"]{background:linear-gradient(100deg,#06827E,#045B61)}
+/* linka spolupráce se symboly loga */
+.line{height:4px;left:7.142%;width:85.716%;top:14px}
+.line{display:none}
+.steps li::after{content:"";position:absolute;height:4px;border-radius:2px;top:-42px;left:calc(50% + 24px);width:calc(100% + 18px - 48px);background:linear-gradient(90deg,#0ABAA6,#06827E);transform-origin:0 50%}
+.steps li:nth-child(n+3)::after{background:linear-gradient(90deg,#08978C,#06827E)}
+.steps li:nth-child(n+5)::after{background:linear-gradient(90deg,#06827E,#045B61)}
+.steps li:last-child::after{display:none}
+.steps li.rv{animation:none}
+.steps.seq h3,.steps.seq p{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.steps.seq p{transition-delay:.12s}
+.steps.seq li::before{transform:scale(0) rotate(-120deg);transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.steps.seq li::after{transform:scaleX(0);transition:transform .5s .42s cubic-bezier(.5,0,.3,1)}
+.steps.seq li.on h3,.steps.seq li.on p,.steps.seq li.on::before,.steps.seq li.on::after{opacity:1;transform:none}
+#postup .head{justify-content:center;text-align:center;margin-bottom:56px}
+.steps{grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;padding-top:56px;text-align:center}
+.steps h3{font-size:22px;min-height:2.2em}
+.steps li:last-child h3{color:#A04E1E}
+.steps li::before{width:32px;height:32px;top:-56px;left:calc(50% - 16px);border:0;background:#F8F6F2 url(../assets/logo/symbol.svg) center/100% no-repeat;box-shadow:0 0 0 6px #F8F6F2}
+/* reference: průsvitné zelené boxy nad symbolem loga */
+.rfw{position:relative;overflow:clip}
+.rfw .asm{width:760px;height:760px;right:-120px;top:calc(50% - 380px)}
+#ref{position:relative;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(60px,7.2vw,104px);line-height:1.12;color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text;width:fit-content;padding-top:.18em;margin-top:-.1em}
+.refs blockquote{font-size:21px;font-weight:400}.refs figure:first-child blockquote{font-size:25px;line-height:1.42}.refs figcaption{font-size:17px}
+.refs{position:relative;gap:20px}
+.refs figure{position:relative;border:0;padding:84px 36px 32px;gap:28px;border-radius:4px;color:#FFFFFF;background:linear-gradient(135deg,rgba(4,91,97,.9),rgba(5,105,108,.84));-webkit-backdrop-filter:blur(10px) saturate(1.3);backdrop-filter:blur(10px) saturate(1.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.refs figure::before{content:"\201C";position:absolute;left:32px;top:26px;height:44px;overflow:hidden;font-family:'Mohave','Arial Narrow',sans-serif;font-size:120px;line-height:104px;color:#D08A55}
+.refs figcaption{color:#F0C5A2}
+.refs figcaption span{color:#FFFFFF !important}
+/* vzorky: šikmé odkrytí místo otáčení */
+.flip,.flip .in{perspective:none;transform-style:flat}
+.flip .in,.flip.on .in,.flip:hover .in{transform:none}
+.flip .bk{transform:none;-webkit-backface-visibility:visible;backface-visibility:visible;clip-path:polygon(-70% 0,-70% 0,0 100%,-70% 100%);transition:clip-path .9s cubic-bezier(.65,0,.15,1)}
+.flip.on .bk{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}
+@media (hover:hover){.flip:hover .bk{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}}
+.flip .cap,.flip .bk .cap{background:rgba(3,63,69,.62);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
+/* formulář */
+.hero-panel,.svc-card,.svc-img,.hero-img,.tile > div,.flip .in,.flip .fr,.flip .bk,.vz-i,.craft-i,.ig > div,.ph{border-radius:4px}
+.svc-img,.flip .in{overflow:hidden}
+.field input,.field textarea{border-radius:4px;border-color:rgba(255,255,255,.55);background:rgba(3,63,69,.3)}
+.chip span{border-radius:999px;border-color:transparent;background:rgba(3,63,69,.36)}
+.chip input:checked + span{border-color:transparent}
+.ph{border:0;background:rgba(255,255,255,.16)}
+.menu{background:linear-gradient(118deg,#033F45,#045B61 32%,#06827E 70%,#0ABAA6 120%)}
+.menu nav,.menu nav a{border-color:rgba(255,255,255,.22)}
+.menu .btn{background:#FFFFFF;color:#045B61}.menu .btn[style]{color:#FFFFFF}
+.dot::before{border-color:#06827E}
+.tip{background:rgba(3,63,69,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.asm{position:absolute;overflow:visible}
+/* šipky: bílá v karamelovém kruhu */
+.ar{flex:0 0 auto;display:block;border-radius:50%;background:linear-gradient(135deg,#D08A55,#B15724 55%,#A04E1E);overflow:hidden}
+.ar path{fill:none;stroke:#FFFFFF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ar.dn{margin:-5px 0}
+.more:hover .ar path{animation:arr .55s cubic-bezier(.6,0,.2,1)}
+@media (prefers-reduced-motion:no-preference){.ar.dn path{animation:ard 2.4s ease-in-out infinite}}
+@media (prefers-reduced-motion:reduce){.more:hover .ar path{animation:none}}
+@keyframes arr{0%{transform:none}45%{transform:translateX(26px)}45.1%{transform:translateX(-26px)}100%{transform:none}}
+@keyframes ard{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+@media (max-width:900px){
+.facts{gap:0;padding-top:20px;padding-bottom:36px}.facts::before{top:20px;bottom:36px;left:20px;right:20px}.facts p{padding:20px 16px;font-size:17px}
+.hero-img{border-radius:0}
+.hdr{background:rgba(236,232,225,.78);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:none}
+.hero-img{--h:300px;--x:30%}
+.lg{width:1275px;height:1275px;margin:-721.7px 0 0 -427.1px}
+.hs-btn{top:10px;bottom:auto;right:10px}
+#postup .head{text-align:left;justify-content:flex-start;margin-bottom:20px}
+.steps{display:flex;gap:16px;padding-top:4px;text-align:left}
+.steps h3{font-size:23px;min-height:0}
+.steps li::after{left:-27px;top:30px;width:4px;height:calc(100% - 22px);transform-origin:50% 0;background:linear-gradient(#0ABAA6,#06827E)}
+.steps li:nth-child(n+3)::after{background:linear-gradient(#08978C,#06827E)}.steps li:nth-child(n+5)::after{background:linear-gradient(#06827E,#045B61)}
+.steps.seq li::after{transform:scaleY(0)}
+.exs{gap:0;padding-top:0;padding-bottom:28px}.ex{border:0}
+#ref{font-size:62px}.refs blockquote,.refs figure:first-child blockquote{font-size:18px;line-height:1.5}.refs{gap:12px}
+.refs figure{padding:72px 24px 24px;background:linear-gradient(135deg,rgba(4,91,97,.9),rgba(5,105,108,.84))}
+.rfw .asm{width:460px;height:460px;right:-150px;top:150px}
+.steps li::before{left:-39px;top:-3px;width:28px;height:28px;box-shadow:0 0 0 4px #F8F6F2}
+.asm{opacity:.75}
+.ar.dn{width:28px;height:28px;margin:0 -7px 0 0}
+}
+/* ===== STYL: bílá, vzduch, zelená jako hlavní barva, hnědá jen v drobnostech ===== */
+body{background:#FFFFFF}
+#top{--bl:20px}
+.btn,.btn.k,.fl button,.chip span,.hs-btn,.hero-panel,.svc-card,.svc-img,.hero-img,.tile > div,.flip .in,.flip .fr,.flip .bk,.vz-i,.craft-i,.ig > div,.ph,.field input,.field textarea{border-radius:0}
+.fl button{background:transparent;border:1px solid rgba(4,91,97,.35)}
+.fl button:hover{background:rgba(6,130,126,.08)}
+.fl button[aria-pressed="true"]{border-color:transparent;color:#FFFFFF}
+.chip span{border:1px solid rgba(255,255,255,.55);background:transparent}
+.steps li::before{background-color:#FFFFFF;box-shadow:0 0 0 6px #FFFFFF}
+.steps.loop h3,.steps.loop p{opacity:1;transform:none}
+.steps.wipe li::after{transform-origin:100% 50%;transition-delay:0s !important}
+.mats{gap:10px}
+/* přednosti: jen čtyři výrazné texty na bílé */
+.facts::before{display:none}
+.facts p{border:0;padding:0;font-family:'Mohave','Arial Narrow',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:25px;line-height:1.16;color:#045B61}
+/* logo jako průzor: v úvodu ukáže skicu pod fotkou, u řemesla zvětší detail */
+.xr,.lp{position:absolute;inset:0;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='251 127.4 339.8 339.8'%3E%3Cpath fill-rule='evenodd' d='M 420.89 127.4 C 514.71 127.4 590.76 203.46 590.76 297.28 C 590.76 303.63 590.41 309.9 589.73 316.07 C 461.89 316.07 470.05 316.07 362.5 316.07 L 366.91 323.58 L 588.73 323.58 C 577.55 395.48 521.28 452.46 449.73 464.7 L 288.79 190.48 C 319.93 152.01 367.54 127.4 420.89 127.4 Z M 441.72 465.88 C 434.89 466.71 427.94 467.15 420.89 467.15 C 327.07 467.15 251.02 391.09 251.02 297.28 C 251.02 259.72 263.21 225.02 283.85 196.89 Z M 441.72 465.88 '/%3E%3C/svg%3E") no-repeat var(--mx,70%) var(--my,50%)/var(--ms,0px) var(--ms,0px);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='251 127.4 339.8 339.8'%3E%3Cpath fill-rule='evenodd' d='M 420.89 127.4 C 514.71 127.4 590.76 203.46 590.76 297.28 C 590.76 303.63 590.41 309.9 589.73 316.07 C 461.89 316.07 470.05 316.07 362.5 316.07 L 366.91 323.58 L 588.73 323.58 C 577.55 395.48 521.28 452.46 449.73 464.7 L 288.79 190.48 C 319.93 152.01 367.54 127.4 420.89 127.4 Z M 441.72 465.88 C 434.89 466.71 427.94 467.15 420.89 467.15 C 327.07 467.15 251.02 391.09 251.02 297.28 C 251.02 259.72 263.21 225.02 283.85 196.89 Z M 441.72 465.88 '/%3E%3C/svg%3E") no-repeat var(--mx,70%) var(--my,50%)/var(--ms,0px) var(--ms,0px)}
+.xr{z-index:2}.lp{z-index:1}.xr img,.lp img{width:100%;height:100%;object-fit:cover}
+.lp img{object-position:center 62%;filter:brightness(1.1) contrast(1.08)}
+.craft-i{isolation:isolate}
+.hero-img,.craft-i{touch-action:pan-y}
+.craft-i{position:relative}.craft-i.rv{animation:none}
+.craft-t span span{color:#B15724 !important}
+/* o nás */
+.ab.grad{background:#FFFFFF !important;color:#1A1A1A !important}
+.ab .h2{color:#1A1A1A}.ab .h2 b{color:transparent;background:linear-gradient(96deg,#045B61,#06827E 45%,#0ABAA6 120%);-webkit-background-clip:text;background-clip:text}
+.ab p,.ab p span{color:#45484A !important}.ab p span{color:#1A1A1A !important}.ab p.label{color:#A04E1E !important}
+.ab .asm path{fill:rgba(6,130,126,.1)}
+/* názvy služeb písmem nadpisů */
+.svc h3,.ex h3{font-weight:400;letter-spacing:.012em;line-height:1.08;font-size:27px;color:#1A1A1A}
+.svc-card{background:rgba(255,255,255,.46);-webkit-backdrop-filter:blur(24px) saturate(1.1);backdrop-filter:blur(24px) saturate(1.1)}
+.svc-card p{color:#1A1A1A}
+/* reference: čistá typografie, první citace velká */
+.refs figure,.refs figure:nth-child(n){background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;color:#1A1A1A;border-radius:0;gap:20px}
+.refs figure::before{display:none}
+.refs figure:first-child::before{content:"\201C";display:block;position:static;height:58px;font-size:150px;line-height:130px;color:#06827E;opacity:1}
+.refs blockquote{font-size:20px;line-height:1.55}
+.refs figcaption{margin-top:0;font-size:16px;color:#045B61}.refs figcaption span{color:#5A5E61 !important}
+/* závěr: jeden souvislý zelený přechod od Ze stavby přes kontakt až po konec patičky */
+.end{background:linear-gradient(172deg,#06827E 0,#056F6F 22%,#045B61 48%,#033F45 78%,#022F34)}
+.igs,#kontakt.grad,footer.dark{background:none !important}
+.igs h2,.igs .more,.igs .more:hover{color:#FFFFFF}
+.igs{margin:0}
+.foot,.legal,.foot .label{color:#C5D6D5}.legal{border-color:rgba(255,255,255,.18)}
+@media (min-width:901px){
+#top{--bl:calc((100vw - min(100vw,1320px)) / 2 + clamp(16px,4vw,56px));overflow-x:clip}
+.sect{padding-top:120px;padding-bottom:120px}
+.h2{font-size:clamp(46px,5vw,72px);line-height:1.08}
+.head{margin-bottom:56px}
+/* úvod: animace přes celou šířku až do rohů, text na skle nad ní */
+.hdr{position:relative;z-index:45}
+.hdr:has(+ .hs)::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.hs{position:relative;max-width:none;padding:0 !important;margin-top:-88px}
+.hero-img{grid-column:1 / -1;height:800px;--x:55%}
+.hero-panel{justify-self:start;width:680px;grid-column:1 / -1;margin:88px 0 0 var(--bl);padding:48px 52px;background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(9px) saturate(1.2);backdrop-filter:blur(9px) saturate(1.2);box-shadow:none}
+.hero-panel .h1 b{background:linear-gradient(96deg,#034B50,#056E6C);-webkit-background-clip:text;background-clip:text}
+.hero-panel .label{color:#8E4319}.hero-panel .lead{color:#1A1A1A;font-weight:450}
+.hs > div:last-child{position:absolute;z-index:3;left:var(--bl);right:76px;bottom:18px;padding:0 !important;pointer-events:none}
+.hcs p{justify-self:end;padding:9px 14px;background:rgba(255,255,255,.8);color:#1A1A1A;font-size:14px}
+.facts{gap:48px;padding-top:72px;padding-bottom:72px}
+.craft{align-items:center;padding-top:48px;padding-bottom:40px}
+.craft-t{grid-column:1 / 8;grid-row:1 / 3;font-size:clamp(72px,8vw,116px);line-height:1.02}
+.craft-i{grid-column:8 / 13;grid-row:1;height:300px}.craft-p{grid-column:8 / 13;grid-row:2;margin-top:20px}
+.about{position:relative;padding-top:120px;padding-bottom:40px}
+.svc{margin-bottom:56px}.svc-img{height:380px;margin-right:calc(var(--bl) * -1)}
+.svc-card{padding:34px 48px 34px 0}
+.svc:nth-of-type(even) .svc-img{grid-column:1 / 9;margin-right:0;margin-left:calc(var(--bl) * -1)}
+.svc:nth-of-type(even) .svc-card{grid-column:7 / 13;padding:34px 0 34px 48px}
+.exs{gap:0 48px;padding-top:16px;padding-bottom:72px}
+.proj{gap:40px 20px}
+.refs{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:56px 104px;align-items:start}
+.refs figure:first-child{grid-row:1 / 3}
+.refs figure:first-child blockquote{font-size:34px;line-height:1.38;font-weight:300}
+.refs figure:nth-child(2){padding-top:62px}
+.rfw > .wrap{padding-top:40px !important;padding-bottom:130px !important}
+#ref{font-size:clamp(46px,5vw,72px);margin-bottom:28px !important}
+.igs > .wrap{padding-top:104px !important;padding-bottom:0 !important}
+.ig{gap:16px}.ig > div{height:auto;aspect-ratio:1}
+#sluzby,#realizace .head,#postup,#vzorkovna,.kon{position:relative}
+.about > div.rv{animation:none}
+.kon,.about{max-width:none;padding-left:var(--bl);padding-right:var(--bl)}
+.kon{padding-top:112px;padding-bottom:84px}
+}
+@media (max-width:900px){
+.hdr{background:rgba(255,255,255,.9)}
+.hero-panel{background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:none}
+.hero-img{height:400px}.hero-panel{margin-top:-170px}
+.facts{gap:26px 22px;padding-top:36px;padding-bottom:36px}.facts p{padding:0;font-size:21px}
+.craft{padding-top:16px;padding-bottom:28px}
+.craft-t{font-size:68px}.craft-i{height:200px;margin-top:10px}
+.sect{padding-top:48px;padding-bottom:48px}
+.steps li::before{box-shadow:0 0 0 4px #FFFFFF}.steps.wipe li::after{transform-origin:50% 100%}
+.svc{margin-bottom:26px}.svc-card{padding:8px 14px 8px 0}
+.exs{padding-top:0}.ex{padding:14px 0}
+#ref{font-size:42px;margin-bottom:14px !important}
+.rfw > .wrap{padding-top:12px !important;padding-bottom:52px !important}
+.refs{display:flex;flex-direction:column;gap:34px;margin:0;padding:0;overflow:visible}
+.refs figure,.refs figure:nth-child(n){width:auto;gap:12px;padding:0}
+.refs figure:first-child::before{height:42px;font-size:110px;line-height:96px}
+.refs figure:first-child blockquote{font-size:23px;line-height:1.42;font-weight:300}
+.refs blockquote{font-size:18px}
+.igs > .wrap{padding-top:48px !important;padding-bottom:0 !important}
+.kon{padding-top:64px}
+.ig > div{width:172px;height:172px}
+}
+@media (min-width:901px){.ab .asm{width:420px !important;height:420px !important;left:calc(var(--bl) + 28px) !important;margin-top:-170px !important}}
+@media (max-width:900px){.ab .asm{display:none}}
+
+/* ===== JEDNOTNÉ SEKCE: stejný nadpis, stejný popisek, stejné mezery ===== */
+#top{--h2:38px;--lg:18px;--gp:14px}
+.h2,#postup .h2,.vz-t .h2,.about .h2,#ref,.igs h2.m,.kon-h h2{font-size:var(--h2) !important;line-height:1.08 !important;margin-top:0;letter-spacing:.012em}
+.head .label,.vz-t > div:first-child .label,.kon-h .label,.about > div > .label:first-child{margin:0 0 var(--lg)}
+.flip .cap,.flip .bk .cap{background:rgba(255,255,255,.72);color:#045B61;font-weight:600;-webkit-backdrop-filter:blur(16px) saturate(1.25);backdrop-filter:blur(16px) saturate(1.25)}
+.mats,.ig{gap:var(--gp)}
+@media (min-width:901px){
+#top{--h2:clamp(44px,4.4vw,63px);--lg:24px;--gp:16px}
+.proj{gap:40px var(--gp)}
+.vz{gap:48px 40px}.vz-t .h2{white-space:nowrap}
+#postup .head{justify-content:flex-start;text-align:left}
+}
+@media (min-width:1400px){
+/* název sekce svisle u levého kraje */
+#sluzby .head .label,#realizace .head .label,#postup .head .label,#vzorkovna .vz-t > div:first-child .label,.kon-h .label,.about > div > .label:first-child{position:absolute;left:calc(var(--bl) * .36);top:128px;writing-mode:vertical-rl;transform:rotate(180deg);line-height:1;font-size:17px;margin:0}
+#realizace .head .label{left:calc(var(--bl) * -.64);top:8px}
+.kon-h .label{top:122px}
+.head .h2,#vzorkovna .h2,.kon-h h2,.about .h2{margin-top:0}
+}
+
+/* úvodní box: od levého kraje, text v jedné ose, plynule přijede */
+.h1 b{padding-left:0}
+.svc p{margin-top:12px}
+@media (min-width:901px){
+.hero-panel{width:calc(var(--bl) + 660px);margin-left:0;padding-left:var(--bl)}
+.svc h3{font-size:clamp(34px,3.3vw,48px)}.ex h3{font-size:30px}
+}
+@media (max-width:900px){.hero-panel{margin-left:0;margin-right:24px;padding-left:20px}}
+@media (prefers-reduced-motion:no-preference){
+.hero-panel{animation:box 1.3s .35s cubic-bezier(.7,0,.15,1) both}
+.hero-panel > *{animation:boxin .8s 1.05s cubic-bezier(.2,.8,.2,1) both}
+.hero-panel > :nth-child(3){animation-delay:1.15s}.hero-panel > :nth-child(4){animation-delay:1.3s}.hero-panel > :nth-child(5){animation-delay:1.45s}
+}
+@keyframes box{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes boxin{from{opacity:0;transform:translateX(-28px)}}
+.svc:first-of-type .svc-img img{object-position:center 54%}
+/* služby: na fotku přesahuje jen pruh, ve kterém leží text */
+@media (min-width:901px){
+.svc-card{grid-column:2 / 7;padding:34px 28px 34px 44px}
+.svc:nth-of-type(even) .svc-card{grid-column:8 / 13;padding:34px 0 34px 28px}
+.svc:first-of-type .svc-card{grid-column:3 / 7}
+}
+@media (max-width:900px){.svc-card{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}}
+.svc p,.ex p{text-wrap:balance}.svc p.sup,.svc .todo{color:#7E3813}
+@media (max-width:900px){.hero-img{height:470px}.hero-panel{margin-top:-104px}}
+@media (prefers-reduced-motion:no-preference){
+.lg{animation:zoom 2s cubic-bezier(.75,0,.2,1) both}
+.lg .a{animation:gone .5s 1.15s both}.lg .b{animation:gone .5s 1.3s both}.lg .c{animation:gone .5s 1.45s both}
+.fz,.skc{animation:show .1s 1.15s backwards}
+.hs.stop .lg,.hs.stop .lg path{animation-play-state:paused}
+@supports (animation-timeline:view()){
+.pw{view-timeline:--pw block}
+.pw .ph2{animation:wipe2 linear both;animation-timeline:--pw;animation-range:entry 90% cover 56%}
+.asmw{view-timeline:--as block}
+.asm .a{animation:ga linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+.asm .b{animation:gb linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+.asm .c{animation:gc linear both;animation-timeline:--as;animation-range:entry 20% cover 48%}
+}}
+@keyframes zoom{0%{opacity:0;transform:scale(.0824)}16%{opacity:1;transform:scale(.1176)}34%{transform:scale(.1176)}76%,100%{opacity:1;transform:scale(1)}}
+@keyframes gone{to{opacity:0}}
+@keyframes show{from{opacity:0}}
+@keyframes ink{from{stroke-dashoffset:1}}
+@keyframes ga{from{transform:translate(-60px,34px)}}
+@keyframes gb{from{transform:translate(44px,-70px)}}
+@keyframes gc{from{transform:translate(60px,52px)}}
+@keyframes node{from{transform:scale(0) rotate(-120deg)}}
+@keyframes wipe2{from{clip-path:polygon(-70% 0,-70% 0,0 100%,-70% 100%)}to{clip-path:polygon(-70% 0,105% 0,175% 100%,-70% 100%)}}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1040px; box-sizing: border-box; background: #ECE8E1; padding: 56px 72px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 40px"><h1 class="m" style="margin: 0; font-size: 76px; line-height: 1">Vizuální <span style="color: #06827E">směr</span></h1><p class="lead" style="max-width: 36em">Vychází z&nbsp;vašeho logo manuálu: stejná písma i&nbsp;barvy, k&nbsp;nim jeden teplý doplněk. Čistý a&nbsp;střídmý, hlavní slovo mají fotky realizací.</p></div>
+<div style="display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 44px; flex: 1 1 auto">
+
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 class="label">Barvy</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px">
+<div><div style="height: 132px; background: #06827E"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Petrolej</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#06827E · hlavní, z&nbsp;loga</p></div><div><div style="height: 132px; background: #045B61"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Tmavý petrolej</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#045B61 · drobný text, kontakt</p></div><div><div style="height: 132px; background: #0ABAA6"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Světlý petrolej</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#0ABAA6 · logo a&nbsp;tmavé pásy</p></div>
+<div><div style="height: 132px; background: #1A1A1A"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Černá</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#1A1A1A · text, z&nbsp;loga</p></div><div><div style="height: 132px; background: #ECE8E1; box-shadow: inset 0 0 0 1px #C9C3B8"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Kámen</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#ECE8E1 · podklad</p></div><div><div style="height: 132px; background: #F8F6F2; box-shadow: inset 0 0 0 1px #C9C3B8"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Papír</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#F8F6F2 · panely</p></div>
+</div>
+<div style="background: #F8F6F2; padding: 18px 20px 20px"><p style="margin: 0 0 12px; font-size: 15px; font-weight: 600">Karamelová, jediný doplněk</p>
+<div style="display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 12px"><div><div style="height: 104px; background: #B15724"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Základ</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#B15724 · linky, šipky</p></div><div><div style="height: 104px; background: #A04E1E"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Na&nbsp;text</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#A04E1E · na&nbsp;světlém</p></div><div><div style="height: 104px; background: #D08A55"></div><p style="margin: 9px 0 0; font-size: 15px; font-weight: 600">Na&nbsp;tmavé</p><p style="margin: 1px 0 0; font-size: 13px; line-height: 1.4; color: #5A5E61">#D08A55 · pásy, linky</p></div></div></div>
+<div style="display: flex; gap: 12px; align-items: center; font-size: 13px; color: #5A5E61"><span style="width: 34px; height: 34px; background: #5B5A36"></span><span style="width: 34px; height: 34px; background: #7A3E2E"></span>Olivová #5B5A36 a&nbsp;terakota #7A3E2E zůstávají v&nbsp;záloze.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 class="label">Písma</h2>
+<div style="background: #F8F6F2; padding: 26px 28px; display: flex; flex-direction: column; gap: 18px; flex: 1 1 auto">
+<div><p class="m" style="margin: 0; font-size: 56px; line-height: 1.1">Interiéry na&nbsp;klíč, <span style="color: #06827E">do&nbsp;posledního detailu.</span></p><p style="margin: 10px 0 0; font-size: 14px; line-height: 1.5; color: #5A5E61">Mohave: nadpisy, velká písmena, telefony. Je to písmo slova INTERIÉRY v&nbsp;logu.</p></div>
+<div style="display: flex; gap: 20px; align-items: center; border-top: 1px solid #C9C3B8; padding-top: 18px"><span aria-hidden="true" style="position: relative; flex: 0 0 72px; height: 112px; color: transparent; font-size: 148px; line-height: 112px; overflow: visible">B<svg class="hw" viewBox="0 -3 57 106" aria-hidden="true"><defs><linearGradient id="wg0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="40" y2="100"><stop offset="0" stop-color="#06827E"></stop><stop offset="1" stop-color="#045B61"></stop></linearGradient><mask id="w00" maskUnits="userSpaceOnUse" x="-20" y="-20" width="110" height="140"><path pathLength="1" style="--dl: 0.00s; --du: 0.49s" d="M8.8 1C7.6 33.7 7.2 66.3 7.4 99"></path></mask><mask id="w01" maskUnits="userSpaceOnUse" x="-20" y="-20" width="110" height="140"><path pathLength="1" style="--dl: 0.61s; --du: 0.86s" d="M1 5C14 2.5 24 2 33 3 47 4.5 48 15 48 25 48 39 41 46 27 47 20 47.5 14 48 8 48.5 20 46.5 28 46.5 36 48 50 51 52 62 52 73 52 88 46 95 33 97 22 98.5 12 98 1 96"></path></mask></defs><g fill="url(#wg0)"><g mask="url(#w00)"><path d="M6 0.9Q5.9 5.4 5.8 7.6Q5.8 9.8 5.7 12.1Q5.7 14.3 5.7 16.5Q5.6 18.7 5.6 21Q5.5 23.2 5.5 25.4Q5.4 27.7 5.4 29.9Q5.3 32.1 5.3 34.3Q5.2 36.6 5.2 38.8Q5.2 41 5.1 43.3Q5.1 45.5 5 47.7Q5 50 5 52.2Q4.9 54.4 4.9 56.6Q4.9 58.9 4.8 61.1Q4.8 63.3 4.8 65.6Q4.8 67.8 4.7 70Q4.7 72.3 4.7 74.5Q4.7 76.7 4.7 78.9Q4.7 81.2 4.8 83.4Q4.9 85.6 5.1 87.9Q5.2 90.1 5.4 92.3Q5.5 94.6 5.7 96.8Q5.8 99 5.9 99.4Q6 99.7 6.2 100Q6.4 100.2 6.7 100.4Q7.1 100.6 7.4 100.5Q7.8 100.5 8.1 100.4Q8.4 100.2 8.6 100Q8.8 99.7 8.9 99.3Q9 99 9.1 96.8Q9.2 94.5 9.4 92.3Q9.5 90.1 9.6 87.9Q9.8 85.6 9.9 83.4Q10 81.2 10 79Q10 76.7 10 74.5Q10 72.3 10 70.1Q10 67.8 10 65.6Q10 63.4 10.1 61.2Q10.1 58.9 10.1 56.7Q10.1 54.5 10.1 52.3Q10.2 50 10.2 47.8Q10.2 45.6 10.3 43.4Q10.3 41.1 10.3 38.9Q10.4 36.7 10.4 34.5Q10.5 32.2 10.5 30Q10.6 27.8 10.6 25.6Q10.7 23.3 10.8 21.1Q10.9 18.9 10.9 16.7Q11 14.4 11.1 12.2Q11.2 10 11.3 7.8Q11.4 5.5 11.5 3.3Q11.6 1.1 11.5 0.5Q11.4 -0.1 11 -0.6Q10.6 -1.1 10.1 -1.4Q9.5 -1.7 8.9 -1.8Q8.3 -1.8 7.7 -1.5Q7.1 -1.3 6.7 -0.8Z"></path></g><g mask="url(#w01)"><path d="M1.3 6.8Q3.1 6.4 3.9 6.3Q4.8 6.1 5.6 6Q6.4 5.8 7.3 5.7Q8.1 5.6 8.9 5.4Q9.7 5.3 10.4 5.2Q11.2 5.1 12 5Q12.8 4.9 13.5 4.8Q14.3 4.7 15 4.7Q15.7 4.6 16.5 4.5Q17.2 4.5 17.9 4.4Q18.6 4.4 19.3 4.3Q20 4.3 20.7 4.3Q21.4 4.2 22 4.2Q22.7 4.2 23.4 4.2Q24 4.2 24.7 4.2Q25.3 4.2 26 4.2Q26.6 4.2 27.3 4.2Q27.9 4.3 28.5 4.3Q29.2 4.3 29.8 4.4Q30.4 4.4 31 4.5Q31.6 4.5 32.2 4.6Q32.8 4.7 33.7 4.8Q34.5 5 35.3 5.1Q36.1 5.3 36.7 5.6Q37.4 5.8 38 6.1Q38.6 6.4 39.1 6.7Q39.7 7 40.1 7.4Q40.6 7.7 40.9 8.1Q41.3 8.5 41.7 8.9Q42 9.3 42.3 9.7Q42.6 10.1 42.8 10.6Q43.1 11 43.3 11.5Q43.5 11.9 43.7 12.4Q43.9 12.9 44.1 13.4Q44.2 13.9 44.4 14.5Q44.5 15 44.6 15.6Q44.7 16.1 44.8 16.7Q44.9 17.3 45 17.9Q45.1 18.5 45.2 19.1Q45.2 19.8 45.2 20.4Q45.3 21 45.3 21.7Q45.3 22.3 45.4 23Q45.4 23.7 45.4 24.3Q45.4 25 45.4 25.9Q45.3 26.7 45.3 27.6Q45.2 28.4 45.1 29.2Q45 29.9 44.9 30.7Q44.8 31.4 44.6 32.1Q44.5 32.8 44.3 33.4Q44.1 34 43.8 34.6Q43.6 35.2 43.4 35.8Q43.1 36.4 42.8 36.9Q42.5 37.4 42.2 37.9Q41.9 38.4 41.5 38.9Q41.1 39.3 40.7 39.8Q40.3 40.2 39.9 40.6Q39.4 41 38.9 41.4Q38.4 41.8 37.9 42.1Q37.4 42.5 36.8 42.8Q36.2 43.1 35.5 43.4Q34.9 43.7 34.2 43.9Q33.5 44.2 32.7 44.4Q32 44.6 31.2 44.7Q30.4 44.9 29.5 45Q28.7 45.2 27.8 45.3Q26.9 45.3 26.4 45.4Q25.9 45.4 25.5 45.5Q25 45.5 24.5 45.5Q24.1 45.6 23.6 45.6Q23.2 45.6 22.7 45.7Q22.2 45.7 21.8 45.7Q21.3 45.8 20.9 45.8Q20.5 45.8 20 45.9Q19.6 45.9 19.1 45.9Q18.7 46 18.3 46Q17.8 46 17.4 46.1Q17 46.1 16.6 46.1Q16.1 46.2 15.7 46.2Q15.3 46.2 14.9 46.3Q14.5 46.3 14 46.3Q13.6 46.4 13.2 46.4Q12.8 46.4 12.4 46.5Q12 46.5 11.6 46.5Q11.1 46.6 10.7 46.6Q10.3 46.6 9.9 46.7Q9.5 46.7 9.1 46.7Q8.7 46.8 8.5 48.5Q8.4 50.2 9.1 50.1Q9.9 49.9 10.6 49.8Q11.4 49.7 12.2 49.6Q12.9 49.5 13.6 49.4Q14.4 49.3 15.1 49.2Q15.8 49.1 16.5 49Q17.2 49 17.8 48.9Q18.5 48.8 19.1 48.8Q19.8 48.7 20.4 48.7Q21.1 48.7 21.7 48.6Q22.3 48.6 22.9 48.6Q23.5 48.6 24.1 48.6Q24.7 48.6 25.3 48.6Q25.9 48.6 26.4 48.6Q27 48.6 27.6 48.6Q28.1 48.7 28.7 48.7Q29.2 48.8 29.8 48.8Q30.3 48.9 30.9 48.9Q31.4 49 32 49.1Q32.5 49.1 33 49.2Q33.6 49.3 34.1 49.4Q34.6 49.5 35.1 49.6Q35.6 49.7 36.5 49.9Q37.3 50.2 38.1 50.4Q38.9 50.7 39.6 51Q40.3 51.4 40.9 51.7Q41.5 52.1 42.1 52.5Q42.7 52.9 43.1 53.3Q43.6 53.7 44.1 54.2Q44.5 54.6 44.9 55.1Q45.3 55.5 45.6 56Q45.9 56.5 46.2 57Q46.5 57.5 46.8 58.1Q47.1 58.6 47.3 59.2Q47.5 59.7 47.7 60.3Q47.9 60.9 48.1 61.5Q48.3 62.1 48.4 62.7Q48.6 63.3 48.7 64Q48.8 64.6 48.9 65.3Q49 65.9 49.1 66.6Q49.2 67.3 49.2 68Q49.3 68.7 49.3 69.4Q49.3 70.1 49.4 70.8Q49.4 71.6 49.4 72.3Q49.4 73 49.4 73.9Q49.4 74.9 49.3 75.8Q49.2 76.7 49.2 77.5Q49.1 78.4 49 79.2Q48.8 79.9 48.7 80.7Q48.6 81.4 48.4 82.1Q48.2 82.8 48 83.4Q47.8 84.1 47.6 84.7Q47.3 85.3 47.1 85.8Q46.8 86.4 46.5 86.9Q46.2 87.4 45.9 87.9Q45.6 88.4 45.2 88.9Q44.9 89.3 44.5 89.8Q44.1 90.2 43.6 90.6Q43.2 91 42.7 91.4Q42.2 91.8 41.7 92.1Q41.2 92.5 40.6 92.8Q40 93.2 39.4 93.5Q38.8 93.8 38.1 94Q37.4 94.3 36.7 94.5Q36 94.8 35.2 95Q34.4 95.2 33.6 95.4Q32.8 95.5 32.1 95.6Q31.3 95.7 30.6 95.8Q29.9 95.9 29.2 96Q28.4 96.1 27.7 96.2Q27 96.3 26.3 96.3Q25.6 96.4 24.8 96.4Q24.1 96.5 23.4 96.5Q22.7 96.6 22 96.6Q21.3 96.6 20.6 96.6Q19.9 96.6 19.2 96.6Q18.5 96.6 17.7 96.6Q17 96.6 16.3 96.6Q15.6 96.6 14.9 96.5Q14.2 96.5 13.5 96.5Q12.8 96.4 12.1 96.4Q11.4 96.3 10.7 96.2Q9.9 96.2 9.2 96.1Q8.5 96 7.8 95.9Q7.1 95.9 6.3 95.8Q5.6 95.7 4.9 95.6Q4.1 95.5 3.4 95.4Q2.7 95.2 1.9 95.1Q1.2 95 1 95Q0.7 95 0.5 95.1Q0.3 95.2 0.2 95.4Q0.1 95.6 0 95.8Q-0 96.1 0 96.3Q0.1 96.5 0.3 96.7Q0.4 96.8 0.6 96.9Q0.8 97 1.6 97.1Q2.3 97.3 3.1 97.4Q3.8 97.5 4.6 97.7Q5.3 97.8 6 97.9Q6.8 98 7.5 98.1Q8.2 98.2 9 98.3Q9.7 98.4 10.4 98.5Q11.2 98.6 11.9 98.6Q12.6 98.7 13.3 98.8Q14.1 98.8 14.8 98.9Q15.5 98.9 16.2 99Q17 99 17.7 99Q18.4 99.1 19.1 99.1Q19.9 99.1 20.6 99.1Q21.3 99.1 22 99.1Q22.8 99.1 23.5 99.1Q24.2 99.1 25 99.1Q25.7 99.1 26.4 99Q27.2 99 27.9 98.9Q28.7 98.9 29.4 98.8Q30.2 98.8 30.9 98.7Q31.7 98.6 32.5 98.6Q33.2 98.5 34.1 98.3Q35 98.2 35.9 98.1Q36.8 97.9 37.6 97.7Q38.4 97.5 39.2 97.3Q40 97 40.8 96.8Q41.5 96.5 42.3 96.2Q43 95.9 43.7 95.5Q44.4 95.2 45.1 94.8Q45.7 94.4 46.3 93.9Q47 93.5 47.5 93Q48.1 92.4 48.6 91.9Q49.2 91.3 49.7 90.7Q50.2 90.1 50.6 89.5Q51 88.8 51.4 88.1Q51.8 87.4 52.2 86.6Q52.5 85.9 52.8 85.1Q53.1 84.3 53.3 83.5Q53.6 82.6 53.8 81.7Q54 80.9 54.1 80Q54.2 79 54.3 78.1Q54.5 77.1 54.5 76.1Q54.6 75.1 54.6 74.1Q54.6 73 54.6 72.2Q54.6 71.5 54.6 70.7Q54.5 69.9 54.5 69.1Q54.5 68.3 54.4 67.6Q54.3 66.8 54.2 66Q54.1 65.2 54 64.5Q53.9 63.7 53.7 63Q53.6 62.2 53.4 61.4Q53.2 60.7 52.9 60Q52.7 59.2 52.4 58.5Q52.1 57.8 51.8 57.1Q51.4 56.4 51 55.7Q50.6 55.1 50.2 54.4Q49.7 53.8 49.2 53.2Q48.7 52.6 48.2 52Q47.6 51.5 47 51Q46.3 50.4 45.6 50Q45 49.5 44.2 49.1Q43.5 48.7 42.7 48.3Q41.9 47.9 41 47.6Q40.2 47.3 39.2 47Q38.3 46.8 37.3 46.5Q36.4 46.3 35.8 46.2Q35.2 46.1 34.6 46Q34.1 46 33.5 45.9Q32.9 45.8 32.4 45.7Q31.8 45.7 31.2 45.6Q30.7 45.6 30.1 45.5Q29.5 45.5 28.9 45.4Q28.3 45.4 27.7 45.4Q27.1 45.3 26.5 45.3Q25.9 45.3 25.3 45.3Q24.7 45.3 24.1 45.3Q23.5 45.3 22.8 45.3Q22.2 45.3 21.6 45.4Q20.9 45.4 20.3 45.4Q19.6 45.4 18.9 45.5Q18.2 45.5 17.5 45.6Q16.9 45.6 16.1 45.7Q15.4 45.8 14.7 45.9Q14 45.9 13.2 46Q12.5 46.1 11.7 46.2Q10.9 46.3 10.1 46.5Q9.4 46.6 8.5 46.7Q7.6 46.8 8.3 48.4Q9 50.1 9.4 50Q9.8 50 10.2 50Q10.6 49.9 11 49.9Q11.4 49.9 11.8 49.8Q12.2 49.8 12.7 49.8Q13.1 49.7 13.5 49.7Q13.9 49.7 14.3 49.6Q14.7 49.6 15.1 49.6Q15.6 49.5 16 49.5Q16.4 49.5 16.8 49.4Q17.3 49.4 17.7 49.4Q18.1 49.3 18.5 49.3Q19 49.3 19.4 49.2Q19.8 49.2 20.3 49.2Q20.7 49.1 21.2 49.1Q21.6 49.1 22 49Q22.5 49 22.9 49Q23.4 48.9 23.9 48.9Q24.3 48.9 24.8 48.8Q25.2 48.8 25.7 48.7Q26.2 48.7 26.7 48.7Q27.1 48.7 28.1 48.6Q29.1 48.5 30 48.4Q30.9 48.3 31.8 48.1Q32.7 47.9 33.6 47.7Q34.4 47.6 35.2 47.3Q36.1 47.1 36.8 46.8Q37.6 46.5 38.4 46.2Q39.1 45.9 39.8 45.5Q40.5 45.2 41.2 44.8Q41.9 44.4 42.5 43.9Q43.2 43.4 43.8 42.9Q44.4 42.4 44.9 41.9Q45.4 41.3 45.9 40.7Q46.4 40.1 46.9 39.4Q47.3 38.7 47.7 38Q48.1 37.3 48.5 36.6Q48.8 35.8 49.1 35Q49.4 34.2 49.6 33.3Q49.8 32.5 50 31.6Q50.2 30.7 50.3 29.8Q50.4 28.9 50.5 27.9Q50.6 27 50.6 26Q50.6 25 50.6 24.3Q50.6 23.6 50.6 22.9Q50.6 22.2 50.6 21.5Q50.5 20.8 50.5 20.1Q50.4 19.3 50.4 18.6Q50.3 17.9 50.2 17.2Q50.1 16.5 50 15.8Q49.9 15.1 49.7 14.4Q49.5 13.7 49.3 13Q49.1 12.3 48.9 11.7Q48.6 11 48.3 10.4Q48 9.7 47.6 9.1Q47.2 8.5 46.8 7.9Q46.4 7.3 45.9 6.8Q45.4 6.2 44.8 5.7Q44.3 5.2 43.7 4.8Q43 4.3 42.4 4Q41.7 3.6 41 3.2Q40.2 2.9 39.4 2.6Q38.6 2.4 37.8 2.1Q37 1.9 36 1.7Q35.1 1.6 34.2 1.4Q33.2 1.3 32.6 1.3Q31.9 1.2 31.3 1.2Q30.7 1.1 30 1.1Q29.4 1 28.7 1Q28.1 0.9 27.4 0.9Q26.7 0.9 26.1 0.9Q25.4 0.9 24.7 0.9Q24 0.9 23.4 0.9Q22.7 0.9 22 0.9Q21.3 0.9 20.6 0.9Q19.8 0.9 19.1 1Q18.4 1 17.7 1Q16.9 1.1 16.2 1.1Q15.4 1.2 14.7 1.3Q13.9 1.3 13.1 1.4Q12.4 1.5 11.6 1.6Q10.8 1.7 10 1.8Q9.2 1.9 8.4 2Q7.5 2.1 6.7 2.2Q5.9 2.3 5 2.5Q4.2 2.6 3.3 2.8Q2.4 2.9 1.6 3.1Q0.7 3.2 0.3 3.4Q-0.1 3.5 -0.3 3.9Q-0.6 4.2 -0.7 4.5Q-0.8 4.9 -0.7 5.3Q-0.7 5.7 -0.4 6Q-0.2 6.4 0.2 6.6Z"></path></g></g></svg></span><div><p class="m" style="margin: 0; font-size: 27px; line-height: 1.1; font-weight: 500">Bytová jádra a&nbsp;interiéry</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #5A5E61">Velké počáteční písmeno nahrazuje číslice. Při&nbsp;posouvání stránky se&nbsp;vybarví.</p></div></div>
+<div style="border-top: 1px solid #C9C3B8; padding-top: 18px"><p style="margin: 0; font-size: 21px; line-height: 1.5">Obklady, podlahy i&nbsp;dveře si&nbsp;osaháte u&nbsp;nás v&nbsp;Ivančicích.</p><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: #5A5E61">Kumbh Sans: texty, popisky, tlačítka. Je to písmo písmen RG&nbsp;v&nbsp;logu.</p></div>
+<p style="margin: auto 0 0; font-size: 13px; color: #5A5E61">Obě písma jsou zdarma i&nbsp;pro&nbsp;komerční web (licence OFL).</p>
+</div></div>
+
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 class="label">Logo</h2>
+<div style="display: grid; grid-template-rows: 1fr 1fr; gap: 12px">
+<div style="background: #F8F6F2; height: 128px; display: flex; align-items: center; justify-content: center; gap: 20px"><img src="../assets/logo/symbol.svg" alt="Symbol RG Interiéry" width="58" height="58"><img src="../assets/logo/word-light.svg" alt="RG Interiéry" width="234" height="35"></div>
+<div style="background: #1A1A1A; height: 128px; display: flex; align-items: center; justify-content: center; gap: 20px"><img src="../assets/logo/symbol.svg" alt="Symbol RG Interiéry na tmavé" width="58" height="58"><img src="../assets/logo/word-dark.svg" alt="RG Interiéry na tmavé" width="234" height="35"></div></div>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #5A5E61">Originál z&nbsp;manuálu s&nbsp;přechodem, na&nbsp;tmavé inverzní varianta. Kolem loga nechat volno na&nbsp;výšku písma.</p>
+<h2 class="label" style="margin-top: 10px">Prvky</h2>
+<div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap"><span class="btn">Nezávazná konzultace</span><span class="btn k">Poptávka</span></div>
+<div style="position: relative; height: 34px; margin-top: 8px"><div style="position: absolute; left: 0; right: 0; top: 5px; height: 3px; background: linear-gradient(90deg, #0ABAA6, #06827E 45%, #045B61)"></div><span style="position: absolute; left: 0; top: 0; width: 13px; height: 13px; box-sizing: border-box; border: 3px solid #06827E; border-radius: 50%; background: #ECE8E1"></span><span style="position: absolute; left: 45%; top: 0; width: 13px; height: 13px; box-sizing: border-box; border: 3px solid #06827E; border-radius: 50%; background: #ECE8E1"></span></div>
+<p style="margin: -10px 0 0; font-size: 14px; line-height: 1.5; color: #5A5E61">Časová osa se&nbsp;kreslí při&nbsp;posouvání a&nbsp;za&nbsp;předáním pokračuje dál.</p>
+<div style="display: flex; gap: 18px; align-items: center"><svg class="ar" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M10.5 18H25M18.8 11.8L25 18L18.8 24.2"></path></svg><span style="width: 90px; height: 2px; background: #B15724"></span><span style="font-size: 14px; color: #5A5E61">Karamelové šipky a&nbsp;linky</span></div>
+<div style="height: 190px; overflow: hidden"><img src="../assets/img/vzorky-nastenka.jpg" alt="Vzorky materiálů na nástěnce ve vzorkovně" style="width: 100%; height: 100%; object-fit: cover"></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1040}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
