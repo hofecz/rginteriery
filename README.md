@@ -2,6 +2,8 @@
 
 Statický web bez sestavování: stačí otevřít `index.html` přes libovolný webový server.
 
+Náhled: https://hofecz.github.io/rginteriery/ (vystavuje se z větve `main` přes GitHub Pages)
+
 - `index.html` – úvodní stránka
 - `realizace.html` – detail realizace
 - `styl.html` – vizuální směr (písma, barvy, logo)
